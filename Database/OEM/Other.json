@@ -1,6 +1,155 @@
 {
   "format": "ferrum-machina-bloatdb",
-  "schema": 1,
-  "version": "0.1.0",
-  "entries": []
+  "schema": 2,
+  "version": "0.2.0",
+  "entries": [
+    {
+      "id": "dolby.access",
+      "name": "Dolby Access / Dolby Audio",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "DolbyLaboratories.DolbyAccess",
+          "DolbyLaboratories.DolbyAudio",
+          "DolbyLaboratories.DolbyAudioPremiumOEM"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Su molti portatili il profilo Dolby migliora molto l'audio; Dolby Access serve anche per Dolby Atmos.",
+      "sources": [
+        "https://github.com/Sycnex/Windows10Debloater",
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
+      "id": "intel.connectivity",
+      "name": "Intel Connectivity Performance Suite",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Intel Connectivity Performance Suite",
+          "Intel® Connectivity Performance Suite"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Intel Corporation",
+          "Intel"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
+      "id": "intel.graphicscommand",
+      "name": "Intel Graphics Command Center / Arc Control",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "AppUp.IntelGraphicsExperience",
+          "AppUp.IntelArcSoftware"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Pannello di controllo grafico Intel: rimuoverlo non disinstalla il driver ma toglie le impostazioni avanzate.",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
+      "id": "intel.optane",
+      "name": "Intel Optane Memory and Storage Management",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "AppUp.IntelOptaneMemoryandStorageManagement"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "ATTENZIONE: non rimuovere se il PC usa memoria Optane o RAID Intel RST.",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
+      "id": "realtek.audioconsole",
+      "name": "Realtek Audio Console",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "RealtekSemiconductorCorp.RealtekAudioControl"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Pannello audio Realtek: rimuoverlo toglie il rilevamento jack e gli effetti, non il driver.",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    }
+  ]
 }

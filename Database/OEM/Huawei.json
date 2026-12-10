@@ -1,6 +1,39 @@
 {
   "format": "ferrum-machina-bloatdb",
-  "schema": 1,
-  "version": "0.1.0",
-  "entries": []
+  "schema": 2,
+  "version": "0.2.0",
+  "entries": [
+    {
+      "id": "huawei.pcmanager",
+      "name": "HUAWEI PC Manager",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "PC Manager",
+          "HUAWEI PC Manager"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Huawei Device Co., Ltd.",
+          "HUAWEI Technologies Co., Ltd."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Gestisce driver, Huawei Share e funzioni Multi-screen: rimuoverlo disattiva queste integrazioni.",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    }
+  ]
 }
