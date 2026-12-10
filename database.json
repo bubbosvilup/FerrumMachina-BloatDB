@@ -1,7 +1,7 @@
 {
   "format": "ferrum-machina-bloatdb",
   "schema": 2,
-  "version": "0.2.0",
+  "version": "0.3.0",
   "entries": [
     {
       "id": "acer.carecenter",
@@ -400,6 +400,38 @@
       ]
     },
     {
+      "id": "asus.aisuite",
+      "name": "ASUS AI Suite",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [],
+        "desktop_name_prefixes": [
+          "AI Suite"
+        ],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Controllo ventole e overclock su schede madri ASUS: versioni vecchie causano instabilita'.",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
       "id": "asus.armourycrate",
       "name": "Armoury Crate",
       "category": "hardware_utility",
@@ -413,9 +445,15 @@
           "ASUS Framework Service",
           "ROG Live Service",
           "AURA lighting effect add-on",
-          "AURA lighting effect add-on x64"
+          "AURA lighting effect add-on x64",
+          "AURA",
+          "AURA Service",
+          "Armoury Crate",
+          "ROG Font Installer"
         ],
-        "desktop_name_prefixes": [],
+        "desktop_name_prefixes": [
+          "Armoury Crate"
+        ],
         "publishers": [
           "ASUSTeK COMPUTER INC.",
           "ASUS",
@@ -466,6 +504,131 @@
       },
       "recommended": false,
       "reason": "Utility del produttore preinstallata: aggiornamenti, supporto o personalizzazione. Non indispensabile al funzionamento di Windows.",
+      "warning": "",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "asus.customhotkey",
+      "name": "ROG CustomHotKey",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "ROG CustomHotKey"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Tasti personalizzabili sui ROG.",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "asus.driverhub",
+      "name": "ASUS DriverHub",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "ASUS DriverHub"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Aggiornamento driver per schede madri ASUS (PC desktop).",
+      "warning": "Ha avuto vulnerabilita' note: se tenuto, va aggiornato. Rimuoverlo non toglie i driver installati.",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "asus.expertwidget",
+      "name": "ASUS ExpertWidget",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "B9ECED6F.ASUSExpertWidget"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "ATTENZIONE: definisce i tasti F1-F4 sugli ExpertBook.",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
+      "id": "asus.gamefirst",
+      "name": "ASUS GameFirst",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [],
+        "desktop_name_prefixes": [
+          "ASUS GameFirst",
+          "GameFirst"
+        ],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Ottimizzatore di rete ASUS, superfluo.",
       "warning": "",
       "sources": [
         "https://github.com/arcadesdude/BRU"
@@ -533,6 +696,75 @@
       "warning": "",
       "sources": [
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "asus.gputweak",
+      "name": "ASUS GPU Tweak",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [],
+        "desktop_name_prefixes": [
+          "ASUS GPU Tweak"
+        ],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Overclock/monitoraggio schede video ASUS.",
+      "sources": [
+        "https://rog.asus.com/articles/guides/armoury-crate-vs-myasus-vs-gpu-tweak-iii-whats-the-difference-between-asus-software/"
+      ]
+    },
+    {
+      "id": "asus.legacypromo",
+      "name": "ASUS Hello / ZenAnywhere / Device Activation / Sync (vecchi)",
+      "category": "promotion",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "ASUS Hello",
+          "ASUS ZenAnywhere",
+          "ASUS Device Activation",
+          "ASUS Sync",
+          "ASUS Install",
+          "Vibe Fun Center"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": true,
+      "reason": "App ASUS promozionali o dismesse.",
+      "warning": "",
+      "sources": [
         "https://github.com/arcadesdude/BRU"
       ]
     },
@@ -690,6 +922,39 @@
       "recommended": false,
       "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
       "warning": "ATTENZIONE: driver/gesture del touchpad sui portatili ASUS meno recenti.",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "asus.sonic",
+      "name": "ASUS Sonic Studio / Sonic Radar",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [],
+        "desktop_name_prefixes": [
+          "Sonic Studio",
+          "Sonic Radar"
+        ],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Effetti audio ROG: rimuoverli puo' peggiorare l'audio.",
       "sources": [
         "https://github.com/arcadesdude/BRU"
       ]
@@ -1285,6 +1550,34 @@
       ]
     },
     {
+      "id": "dirac.audio",
+      "name": "Dirac Audio Manager",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "DrivewintechTechnologyCo.DiracAudoManager"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Effetti audio su alcuni Vivobook: rimuoverlo puo' peggiorare l'audio.",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
       "id": "dolby.access",
       "name": "Dolby Access / Dolby Audio",
       "category": "hardware_utility",
@@ -1292,7 +1585,8 @@
         "appx_names": [
           "DolbyLaboratories.DolbyAccess",
           "DolbyLaboratories.DolbyAudio",
-          "DolbyLaboratories.DolbyAudioPremiumOEM"
+          "DolbyLaboratories.DolbyAudioPremiumOEM",
+          "DolbyLaboratories.DolbyDigitalPlusDecoderOEM"
         ],
         "desktop_names": [],
         "desktop_name_prefixes": [],
@@ -1383,6 +1677,40 @@
       ]
     },
     {
+      "id": "gigabyte.controlcenter",
+      "name": "GIGABYTE Control Center / AORUS",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [],
+        "desktop_name_prefixes": [
+          "GIGABYTE Control Center",
+          "AORUS Engine",
+          "GIGABYTE App Center"
+        ],
+        "publishers": [
+          "GIGA-BYTE TECHNOLOGY CO., LTD.",
+          "GIGABYTE",
+          "Gigabyte Technology Co., Ltd."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Ventole, illuminazione e aggiornamenti su PC e schede madri GIGABYTE/AORUS.",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
       "id": "hp.3ddriveguard",
       "name": "HP 3D DriveGuard",
       "category": "hardware_utility",
@@ -1419,7 +1747,7 @@
     },
     {
       "id": "hp.aiexperience",
-      "name": "HP AI Experience Center",
+      "name": "HP AI Companion / AI Experience Center",
       "category": "oem_utility",
       "match": {
         "appx_names": [
@@ -1603,6 +1931,43 @@
       ]
     },
     {
+      "id": "hp.customerexperience",
+      "name": "HP Customer Experience / Feedback / Odometer (telemetria)",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "HP Customer Experience Enhancements",
+          "HP Customer Feedback",
+          "HP Odometer"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "HP Inc.",
+          "HP",
+          "HP Inc",
+          "Hewlett-Packard Company",
+          "Hewlett-Packard",
+          "HP Development Company, L.P."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Servizio di telemetria o analisi del produttore, senza funzioni visibili per l'utente.",
+      "warning": "",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
       "id": "hp.documentation",
       "name": "HP Documentation",
       "category": "oem_utility",
@@ -1666,6 +2031,42 @@
       "sources": [
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "hp.eprint",
+      "name": "HP ePrint",
+      "category": "optional_app",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "HP ePrint",
+          "HP ePrint SW"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "HP Inc.",
+          "HP",
+          "HP Inc",
+          "Hewlett-Packard Company",
+          "Hewlett-Packard",
+          "HP Development Company, L.P."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Vecchio software HP per stampa via e-mail.",
+      "warning": "Verificare che il cliente non lo usi per stampare.",
+      "sources": [
         "https://github.com/arcadesdude/BRU"
       ]
     },
@@ -1749,7 +2150,11 @@
           "HP Insights",
           "HP Insights Analytics",
           "HP Insights Analytics - Dependencies",
-          "HP Insights Analytics Service"
+          "HP Insights Analytics Service",
+          "WXP Insights",
+          "WXP Insights Agent",
+          "WXP Insights Analytics",
+          "HP Smart Support"
         ],
         "desktop_name_prefixes": [],
         "publishers": [
@@ -1819,6 +2224,78 @@
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
         "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "hp.legacytools",
+      "name": "HP Velocity / Sure Connect / Battery Recall (vecchi)",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "HP Velocity",
+          "HP Sure Connect",
+          "HP Battery Recall Utility"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "HP Inc.",
+          "HP",
+          "HP Inc",
+          "Hewlett-Packard Company",
+          "Hewlett-Packard",
+          "HP Development Company, L.P."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility HP di vecchia generazione, dismesse o superflue.",
+      "warning": "",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "hp.macaddress",
+      "name": "HP MAC Address Manager",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "HP MAC Address Manager"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "HP Inc.",
+          "HP",
+          "HP Inc",
+          "Hewlett-Packard Company",
+          "Hewlett-Packard",
+          "HP Development Company, L.P."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Gestisce il MAC passthrough con dock HP: in ambienti aziendali con filtro MAC puo' servire.",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
       ]
     },
     {
@@ -2231,7 +2708,8 @@
         ],
         "desktop_names": [
           "HP Support Assistant",
-          "HP Support Solutions Framework"
+          "HP Support Solutions Framework",
+          "HP Support Framework"
         ],
         "desktop_name_prefixes": [],
         "publishers": [
@@ -2260,6 +2738,41 @@
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
         "https://github.com/arcadesdude/BRU",
         "https://support.hp.com/us-en/help/hp-support-assistant"
+      ]
+    },
+    {
+      "id": "hp.systemdefaults",
+      "name": "HP System Default Settings",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "HP System Default Settings"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "HP Inc.",
+          "HP",
+          "HP Inc",
+          "Hewlett-Packard Company",
+          "Hewlett-Packard",
+          "HP Development Company, L.P."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Componente HP che applica impostazioni predefinite di fabbrica.",
+      "warning": "",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
       ]
     },
     {
@@ -2370,7 +2883,9 @@
       "name": "HP Wolf Security / Sure Sense (suite di sicurezza)",
       "category": "security_trial",
       "match": {
-        "appx_names": [],
+        "appx_names": [
+          "AD2F1837.HPSureShieldAI"
+        ],
         "desktop_names": [
           "HP Wolf Security",
           "HP Wolf Security - Console",
@@ -2378,7 +2893,11 @@
           "HP Wolf Security Application Support for Sure Sense",
           "HP Wolf Security Application Support for Windows",
           "HP Sure Sense Installer",
-          "HP Client Security Manager"
+          "HP Sure Sense",
+          "HP Sure Run",
+          "HP Sure Run Module",
+          "HP Client Security Manager",
+          "HP ProtectTools Security Manager"
         ],
         "desktop_name_prefixes": [
           "HP Wolf Security Application Support for Chrome"
@@ -2535,6 +3054,34 @@
       ]
     },
     {
+      "id": "intel.mestatus",
+      "name": "Intel Management and Security Status (app)",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [
+          "AppUp.IntelManagementandSecurityStatus"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Pannello informativo di Intel ME/AMT; il driver resta installato.",
+      "warning": "",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
       "id": "intel.optane",
       "name": "Intel Optane Memory and Storage Management",
       "category": "hardware_utility",
@@ -2558,6 +3105,34 @@
       "recommended": false,
       "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
       "warning": "ATTENZIONE: non rimuovere se il PC usa memoria Optane o RAID Intel RST.",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
+      "id": "intelligo.ai",
+      "name": "Intelligo AI Noise Cancellation / Meeting",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "IntelligoTechnologyInc.541271065CCE8"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Cancellazione rumore microfono su ExpertBook.",
       "sources": [
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
       ]
@@ -2663,6 +3238,40 @@
       ]
     },
     {
+      "id": "lenovo.dock",
+      "name": "Lenovo Dock Manager / Legion Accessory Central",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Lenovo Dock Manager",
+          "Legion Accessory Central"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Lenovo Group Ltd.",
+          "Lenovo",
+          "Lenovo Inc.",
+          "Lenovo (Beijing) Limited"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Aggiornamento firmware di dock e accessori Lenovo/Legion.",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
       "id": "lenovo.glance",
       "name": "Glance by Mirametrix",
       "category": "oem_utility",
@@ -2722,6 +3331,180 @@
       ]
     },
     {
+      "id": "lenovo.legacy",
+      "name": "Lenovo Solution Center / Companion / Photo Master / Reach / Motion Control (vecchi)",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Lenovo Solution Center",
+          "Lenovo Companion",
+          "Lenovo Photo Master",
+          "Lenovo Reach",
+          "Lenovo Motion Control",
+          "Lenovo Patch Utility",
+          "Lenovo PC Manager"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Lenovo Group Ltd.",
+          "Lenovo",
+          "Lenovo Inc.",
+          "Lenovo (Beijing) Limited"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "App Lenovo di vecchia generazione, dismesse; Lenovo Solution Center ha avuto vulnerabilita' note.",
+      "warning": "",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "lenovo.qira",
+      "name": "Lenovo Qira",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Lenovo Qira"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Lenovo Group Ltd.",
+          "Lenovo",
+          "Lenovo Inc.",
+          "Lenovo (Beijing) Limited"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Assistente AI Lenovo preinstallato.",
+      "warning": "",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
+      "id": "lenovo.quickclean",
+      "name": "Lenovo Quick Clean",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Lenovo Quick Clean"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Lenovo Group Ltd.",
+          "Lenovo",
+          "Lenovo Inc.",
+          "Lenovo (Beijing) Limited"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility del produttore preinstallata: aggiornamenti, supporto o personalizzazione. Non indispensabile al funzionamento di Windows.",
+      "warning": "",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
+      "id": "lenovo.readyfor",
+      "name": "Lenovo Ready For",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Ready For Assistant",
+          "Lenovo Ready For",
+          "Ready For"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Lenovo Group Ltd.",
+          "Lenovo",
+          "Lenovo Inc.",
+          "Lenovo (Beijing) Limited",
+          "Motorola Mobility LLC"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Collegamento tra smartphone Motorola/Lenovo e PC.",
+      "warning": "Utile se il cliente ha uno smartphone Motorola.",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
+      "id": "lenovo.servicebridge",
+      "name": "Lenovo Service Bridge",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Lenovo Service Bridge"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Lenovo Group Ltd.",
+          "Lenovo",
+          "Lenovo Inc.",
+          "Lenovo (Beijing) Limited"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Componente usato dal sito di supporto Lenovo per riconoscere il PC.",
+      "warning": "",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
       "id": "lenovo.smartappearance",
       "name": "Lenovo Smart Appearance",
       "category": "oem_utility",
@@ -2729,9 +3512,17 @@
         "appx_names": [
           "E0469640.SmartAppearance"
         ],
-        "desktop_names": [],
+        "desktop_names": [
+          "Lenovo Smart Appearance",
+          "Lenovo Smart Appearance Components"
+        ],
         "desktop_name_prefixes": [],
-        "publishers": []
+        "publishers": [
+          "Lenovo Group Ltd.",
+          "Lenovo",
+          "Lenovo Inc.",
+          "Lenovo (Beijing) Limited"
+        ]
       },
       "scope": {
         "os_versions": [
@@ -2788,6 +3579,9 @@
         ],
         "desktop_names": [
           "Lenovo Smart Meetings",
+          "Lenovo Smart Meeting",
+          "Lenovo Smart Meeting Components",
+          "AI Meeting Manager",
           "AI Meeting Manager Service"
         ],
         "desktop_name_prefixes": [],
@@ -2851,6 +3645,39 @@
       ]
     },
     {
+      "id": "lenovo.smartstorage",
+      "name": "Lenovo Smart Storage",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Lenovo Smart Storage"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Lenovo Group Ltd.",
+          "Lenovo",
+          "Lenovo Inc.",
+          "Lenovo (Beijing) Limited"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility del produttore preinstallata: aggiornamenti, supporto o personalizzazione. Non indispensabile al funzionamento di Windows.",
+      "warning": "",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
       "id": "lenovo.subscription",
       "name": "Lenovo Subscription Marketplace",
       "category": "promotion",
@@ -2890,7 +3717,8 @@
       "match": {
         "appx_names": [],
         "desktop_names": [
-          "Lenovo System Update"
+          "Lenovo System Update",
+          "ThinkVantage System Update"
         ],
         "desktop_name_prefixes": [],
         "publishers": [
@@ -3030,6 +3858,7 @@
           "LenovoCompanyLimited.LenovoVantageService"
         ],
         "desktop_names": [
+          "Lenovo Vantage",
           "Lenovo Vantage Service",
           "Lenovo Commercial Vantage"
         ],
@@ -3102,7 +3931,9 @@
         "appx_names": [],
         "desktop_names": [
           "Lenovo Welcome",
-          "Lenovo Now"
+          "Lenovo Now",
+          "LenovoNow",
+          "LenovoWelcome"
         ],
         "desktop_name_prefixes": [],
         "publishers": [
@@ -3129,6 +3960,42 @@
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
         "https://github.com/arcadesdude/BRU",
         "https://support.lenovo.com/solutions/ht508689"
+      ]
+    },
+    {
+      "id": "lenovo.xrite",
+      "name": "X-Rite Color Assistant",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "X-Rite Color Assistant"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "X-Rite",
+          "X-Rite, Inc.",
+          "X-Rite Incorporated",
+          "Lenovo Group Ltd.",
+          "Lenovo",
+          "Lenovo Inc.",
+          "Lenovo (Beijing) Limited"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Profili colore del display su alcuni Lenovo: rimuoverlo puo' alterare la resa dei colori.",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
       ]
     },
     {
@@ -5471,6 +6338,8 @@
           "Micro-Star International Co., Ltd.",
           "MSI",
           "Micro-Star INT'L CO., LTD.",
+          "Micro-Star International",
+          "MICRO-STAR INT'L,.LTD.",
           "BlueStack Systems, Inc.",
           "BlueStack Systems"
         ]
@@ -5506,7 +6375,9 @@
         "publishers": [
           "Micro-Star International Co., Ltd.",
           "MSI",
-          "Micro-Star INT'L CO., LTD."
+          "Micro-Star INT'L CO., LTD.",
+          "Micro-Star International",
+          "MICRO-STAR INT'L,.LTD."
         ]
       },
       "scope": {
@@ -5544,7 +6415,9 @@
         "publishers": [
           "Micro-Star International Co., Ltd.",
           "MSI",
-          "Micro-Star INT'L CO., LTD."
+          "Micro-Star INT'L CO., LTD.",
+          "Micro-Star International",
+          "MICRO-STAR INT'L,.LTD."
         ]
       },
       "scope": {
@@ -8123,6 +8996,71 @@
       ]
     },
     {
+      "id": "razer.cortex",
+      "name": "Razer Cortex",
+      "category": "optional_app",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [],
+        "desktop_name_prefixes": [
+          "Razer Cortex"
+        ],
+        "publishers": [
+          "Razer Inc.",
+          "Razer Inc",
+          "Razer"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Game booster/launcher promosso da Razer Synapse.",
+      "warning": "Verificare che il cliente non lo usi.",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "razer.synapse",
+      "name": "Razer Synapse / Central",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [],
+        "desktop_name_prefixes": [
+          "Razer Synapse",
+          "Razer Central"
+        ],
+        "publishers": [
+          "Razer Inc.",
+          "Razer Inc",
+          "Razer"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Necessario per illuminazione, macro e profili di periferiche e portatili Razer.",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
       "id": "realtek.audioconsole",
       "name": "Realtek Audio Console",
       "category": "hardware_utility",
@@ -8172,7 +9110,8 @@
         "publishers": [
           "Samsung Electronics Co., Ltd.",
           "Samsung Electronics",
-          "Samsung"
+          "Samsung",
+          "Samsung Electronics Co, Ltd."
         ]
       },
       "scope": {
@@ -8207,7 +9146,8 @@
         "publishers": [
           "Samsung Electronics Co., Ltd.",
           "Samsung Electronics",
-          "Samsung"
+          "Samsung",
+          "Samsung Electronics Co, Ltd."
         ]
       },
       "scope": {
@@ -8251,7 +9191,8 @@
         "publishers": [
           "Samsung Electronics Co., Ltd.",
           "Samsung Electronics",
-          "Samsung"
+          "Samsung",
+          "Samsung Electronics Co, Ltd."
         ]
       },
       "scope": {
@@ -8286,7 +9227,8 @@
         "publishers": [
           "Samsung Electronics Co., Ltd.",
           "Samsung Electronics",
-          "Samsung"
+          "Samsung",
+          "Samsung Electronics Co, Ltd."
         ]
       },
       "scope": {
@@ -8324,7 +9266,8 @@
         "publishers": [
           "Samsung Electronics Co., Ltd.",
           "Samsung Electronics",
-          "Samsung"
+          "Samsung",
+          "Samsung Electronics Co, Ltd."
         ]
       },
       "scope": {
@@ -8368,7 +9311,8 @@
         "publishers": [
           "Samsung Electronics Co., Ltd.",
           "Samsung Electronics",
-          "Samsung"
+          "Samsung",
+          "Samsung Electronics Co, Ltd."
         ]
       },
       "scope": {
@@ -8404,7 +9348,8 @@
         "publishers": [
           "Samsung Electronics Co., Ltd.",
           "Samsung Electronics",
-          "Samsung"
+          "Samsung",
+          "Samsung Electronics Co, Ltd."
         ]
       },
       "scope": {

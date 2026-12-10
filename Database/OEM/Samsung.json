@@ -1,7 +1,7 @@
 {
   "format": "ferrum-machina-bloatdb",
   "schema": 2,
-  "version": "0.2.0",
+  "version": "0.3.0",
   "entries": [
     {
       "id": "samsung.account",
@@ -25,7 +25,8 @@
         "publishers": [
           "Samsung Electronics Co., Ltd.",
           "Samsung Electronics",
-          "Samsung"
+          "Samsung",
+          "Samsung Electronics Co, Ltd."
         ]
       },
       "scope": {
@@ -60,7 +61,8 @@
         "publishers": [
           "Samsung Electronics Co., Ltd.",
           "Samsung Electronics",
-          "Samsung"
+          "Samsung",
+          "Samsung Electronics Co, Ltd."
         ]
       },
       "scope": {
@@ -104,7 +106,8 @@
         "publishers": [
           "Samsung Electronics Co., Ltd.",
           "Samsung Electronics",
-          "Samsung"
+          "Samsung",
+          "Samsung Electronics Co, Ltd."
         ]
       },
       "scope": {
@@ -139,7 +142,8 @@
         "publishers": [
           "Samsung Electronics Co., Ltd.",
           "Samsung Electronics",
-          "Samsung"
+          "Samsung",
+          "Samsung Electronics Co, Ltd."
         ]
       },
       "scope": {
@@ -177,7 +181,8 @@
         "publishers": [
           "Samsung Electronics Co., Ltd.",
           "Samsung Electronics",
-          "Samsung"
+          "Samsung",
+          "Samsung Electronics Co, Ltd."
         ]
       },
       "scope": {
@@ -221,7 +226,8 @@
         "publishers": [
           "Samsung Electronics Co., Ltd.",
           "Samsung Electronics",
-          "Samsung"
+          "Samsung",
+          "Samsung Electronics Co, Ltd."
         ]
       },
       "scope": {
@@ -257,7 +263,8 @@
         "publishers": [
           "Samsung Electronics Co., Ltd.",
           "Samsung Electronics",
-          "Samsung"
+          "Samsung",
+          "Samsung Electronics Co, Ltd."
         ]
       },
       "scope": {

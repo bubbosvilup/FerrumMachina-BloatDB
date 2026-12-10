@@ -1,7 +1,7 @@
 {
   "format": "ferrum-machina-bloatdb",
   "schema": 2,
-  "version": "0.2.0",
+  "version": "0.3.0",
   "entries": [
     {
       "id": "lenovo.ainow",
@@ -104,6 +104,40 @@
       ]
     },
     {
+      "id": "lenovo.dock",
+      "name": "Lenovo Dock Manager / Legion Accessory Central",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Lenovo Dock Manager",
+          "Legion Accessory Central"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Lenovo Group Ltd.",
+          "Lenovo",
+          "Lenovo Inc.",
+          "Lenovo (Beijing) Limited"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Aggiornamento firmware di dock e accessori Lenovo/Legion.",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
       "id": "lenovo.glance",
       "name": "Glance by Mirametrix",
       "category": "oem_utility",
@@ -163,6 +197,180 @@
       ]
     },
     {
+      "id": "lenovo.legacy",
+      "name": "Lenovo Solution Center / Companion / Photo Master / Reach / Motion Control (vecchi)",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Lenovo Solution Center",
+          "Lenovo Companion",
+          "Lenovo Photo Master",
+          "Lenovo Reach",
+          "Lenovo Motion Control",
+          "Lenovo Patch Utility",
+          "Lenovo PC Manager"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Lenovo Group Ltd.",
+          "Lenovo",
+          "Lenovo Inc.",
+          "Lenovo (Beijing) Limited"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "App Lenovo di vecchia generazione, dismesse; Lenovo Solution Center ha avuto vulnerabilita' note.",
+      "warning": "",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "lenovo.qira",
+      "name": "Lenovo Qira",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Lenovo Qira"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Lenovo Group Ltd.",
+          "Lenovo",
+          "Lenovo Inc.",
+          "Lenovo (Beijing) Limited"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Assistente AI Lenovo preinstallato.",
+      "warning": "",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
+      "id": "lenovo.quickclean",
+      "name": "Lenovo Quick Clean",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Lenovo Quick Clean"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Lenovo Group Ltd.",
+          "Lenovo",
+          "Lenovo Inc.",
+          "Lenovo (Beijing) Limited"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility del produttore preinstallata: aggiornamenti, supporto o personalizzazione. Non indispensabile al funzionamento di Windows.",
+      "warning": "",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
+      "id": "lenovo.readyfor",
+      "name": "Lenovo Ready For",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Ready For Assistant",
+          "Lenovo Ready For",
+          "Ready For"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Lenovo Group Ltd.",
+          "Lenovo",
+          "Lenovo Inc.",
+          "Lenovo (Beijing) Limited",
+          "Motorola Mobility LLC"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Collegamento tra smartphone Motorola/Lenovo e PC.",
+      "warning": "Utile se il cliente ha uno smartphone Motorola.",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
+      "id": "lenovo.servicebridge",
+      "name": "Lenovo Service Bridge",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Lenovo Service Bridge"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Lenovo Group Ltd.",
+          "Lenovo",
+          "Lenovo Inc.",
+          "Lenovo (Beijing) Limited"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Componente usato dal sito di supporto Lenovo per riconoscere il PC.",
+      "warning": "",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
       "id": "lenovo.smartappearance",
       "name": "Lenovo Smart Appearance",
       "category": "oem_utility",
@@ -170,9 +378,17 @@
         "appx_names": [
           "E0469640.SmartAppearance"
         ],
-        "desktop_names": [],
+        "desktop_names": [
+          "Lenovo Smart Appearance",
+          "Lenovo Smart Appearance Components"
+        ],
         "desktop_name_prefixes": [],
-        "publishers": []
+        "publishers": [
+          "Lenovo Group Ltd.",
+          "Lenovo",
+          "Lenovo Inc.",
+          "Lenovo (Beijing) Limited"
+        ]
       },
       "scope": {
         "os_versions": [
@@ -229,6 +445,9 @@
         ],
         "desktop_names": [
           "Lenovo Smart Meetings",
+          "Lenovo Smart Meeting",
+          "Lenovo Smart Meeting Components",
+          "AI Meeting Manager",
           "AI Meeting Manager Service"
         ],
         "desktop_name_prefixes": [],
@@ -292,6 +511,39 @@
       ]
     },
     {
+      "id": "lenovo.smartstorage",
+      "name": "Lenovo Smart Storage",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Lenovo Smart Storage"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Lenovo Group Ltd.",
+          "Lenovo",
+          "Lenovo Inc.",
+          "Lenovo (Beijing) Limited"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility del produttore preinstallata: aggiornamenti, supporto o personalizzazione. Non indispensabile al funzionamento di Windows.",
+      "warning": "",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
       "id": "lenovo.subscription",
       "name": "Lenovo Subscription Marketplace",
       "category": "promotion",
@@ -331,7 +583,8 @@
       "match": {
         "appx_names": [],
         "desktop_names": [
-          "Lenovo System Update"
+          "Lenovo System Update",
+          "ThinkVantage System Update"
         ],
         "desktop_name_prefixes": [],
         "publishers": [
@@ -471,6 +724,7 @@
           "LenovoCompanyLimited.LenovoVantageService"
         ],
         "desktop_names": [
+          "Lenovo Vantage",
           "Lenovo Vantage Service",
           "Lenovo Commercial Vantage"
         ],
@@ -543,7 +797,9 @@
         "appx_names": [],
         "desktop_names": [
           "Lenovo Welcome",
-          "Lenovo Now"
+          "Lenovo Now",
+          "LenovoNow",
+          "LenovoWelcome"
         ],
         "desktop_name_prefixes": [],
         "publishers": [
@@ -570,6 +826,42 @@
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
         "https://github.com/arcadesdude/BRU",
         "https://support.lenovo.com/solutions/ht508689"
+      ]
+    },
+    {
+      "id": "lenovo.xrite",
+      "name": "X-Rite Color Assistant",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "X-Rite Color Assistant"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "X-Rite",
+          "X-Rite, Inc.",
+          "X-Rite Incorporated",
+          "Lenovo Group Ltd.",
+          "Lenovo",
+          "Lenovo Inc.",
+          "Lenovo (Beijing) Limited"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Profili colore del display su alcuni Lenovo: rimuoverlo puo' alterare la resa dei colori.",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
       ]
     }
   ]
