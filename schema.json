@@ -13,7 +13,7 @@
       "const": "ferrum-machina-bloatdb"
     },
     "schema": {
-      "const": 1
+      "const": 2
     },
     "version": {
       "type": "string",
@@ -68,6 +68,7 @@
           "required": [
             "appx_names",
             "desktop_names",
+            "desktop_name_prefixes",
             "publishers"
           ],
           "properties": {
@@ -100,6 +101,16 @@
               },
               "uniqueItems": true,
               "maxItems": 64
+            },
+            "desktop_name_prefixes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 5,
+                "maxLength": 256
+              },
+              "uniqueItems": true,
+              "maxItems": 64
             }
           },
           "anyOf": [
@@ -113,6 +124,16 @@
             {
               "properties": {
                 "desktop_names": {
+                  "minItems": 1
+                },
+                "publishers": {
+                  "minItems": 1
+                }
+              }
+            },
+            {
+              "properties": {
+                "desktop_name_prefixes": {
                   "minItems": 1
                 },
                 "publishers": {
@@ -204,11 +225,22 @@
           "if": {
             "properties": {
               "match": {
-                "properties": {
-                  "desktop_names": {
-                    "minItems": 1
+                "anyOf": [
+                  {
+                    "properties": {
+                      "desktop_names": {
+                        "minItems": 1
+                      }
+                    }
+                  },
+                  {
+                    "properties": {
+                      "desktop_name_prefixes": {
+                        "minItems": 1
+                      }
+                    }
                   }
-                }
+                ]
               }
             }
           },
@@ -244,8 +276,44 @@
               }
             }
           }
+        },
+        {
+          "if": {
+            "properties": {
+              "scope": {
+                "anyOf": [
+                  {
+                    "properties": {
+                      "families": {
+                        "minItems": 1
+                      }
+                    }
+                  },
+                  {
+                    "properties": {
+                      "models": {
+                        "minItems": 1
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "scope": {
+                "properties": {
+                  "manufacturers": {
+                    "minItems": 1
+                  }
+                }
+              }
+            }
+          }
         }
       ]
     }
-  }
+  },
+  "title": "Ferrum Machina BloatDB schema 2"
 }

@@ -1,6 +1,531 @@
 {
   "format": "ferrum-machina-bloatdb",
-  "schema": 1,
-  "version": "0.1.0",
-  "entries": []
+  "schema": 2,
+  "version": "0.2.0",
+  "entries": [
+    {
+      "id": "dell.alienware",
+      "name": "Alienware Command Center",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "DellInc.AlienwareCommandCenter"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [
+          "Alienware Command Center"
+        ],
+        "publishers": [
+          "Dell Inc.",
+          "Dell",
+          "Dell Technologies",
+          "Dell Technologies Inc.",
+          "Alienware"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Gestione illuminazione, ventole e profili su Alienware/G-series.",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "dell.commandupdate",
+      "name": "Dell Command | Update",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "DellInc.DellCommandUpdate"
+        ],
+        "desktop_names": [
+          "Dell Command | Update",
+          "Dell Command | Update for Windows Universal",
+          "Dell Command | Update for Windows 10",
+          "Dell Update"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Dell Inc.",
+          "Dell",
+          "Dell Technologies",
+          "Dell Technologies Inc."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Aggiornamento driver e BIOS Dell.",
+      "warning": "Utile per mantenere aggiornati driver e BIOS: di norma conservarlo.",
+      "sources": [
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "dell.coreservices",
+      "name": "Dell Core Services / Trusted Device",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Dell Core Services",
+          "Dell Trusted Device",
+          "Dell Trusted Device Agent"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Dell Inc.",
+          "Dell",
+          "Dell Technologies",
+          "Dell Technologies Inc."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility del produttore preinstallata: aggiornamenti, supporto o personalizzazione. Non indispensabile al funzionamento di Windows.",
+      "warning": "Componenti condivisi dai programmi Dell: rimuoverli dopo gli altri programmi Dell.",
+      "sources": [
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "dell.customerconnect",
+      "name": "Dell Customer Connect / Product Registration",
+      "category": "promotion",
+      "match": {
+        "appx_names": [
+          "DellInc.DellCustomerConnect",
+          "DellInc.DellProductRegistration"
+        ],
+        "desktop_names": [
+          "Dell Customer Connect",
+          "Dell Product Registration",
+          "Dell Registration"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Dell Inc.",
+          "Dell",
+          "Dell Technologies",
+          "Dell Technologies Inc."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": true,
+      "reason": "Software promozionale o di registrazione preinstallato dal produttore, senza funzioni per l'hardware.",
+      "warning": "",
+      "sources": [
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "dell.digitaldelivery",
+      "name": "Dell Digital Delivery",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [
+          "DellInc.DellDigitalDelivery"
+        ],
+        "desktop_names": [
+          "Dell Digital Delivery",
+          "Dell Digital Delivery Services"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Dell Inc.",
+          "Dell",
+          "Dell Technologies",
+          "Dell Technologies Inc."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Scarica software acquistato insieme al PC.",
+      "warning": "Se il cliente ha acquistato software insieme al PC (es. Office, antivirus), potrebbe servire per scaricarlo.",
+      "sources": [
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
+        "https://github.com/arcadesdude/BRU",
+        "https://www.dell.com/support/kbdoc/en-us/000126017/dell-digital-delivery"
+      ]
+    },
+    {
+      "id": "dell.helpsupport",
+      "name": "Dell Help & Support / MyDell",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [
+          "DellInc.DellHelpSupport",
+          "DellInc.MyDell"
+        ],
+        "desktop_names": [
+          "MyDell",
+          "Dell Help & Support"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Dell Inc.",
+          "Dell",
+          "Dell Technologies",
+          "Dell Technologies Inc."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility del produttore preinstallata: aggiornamenti, supporto o personalizzazione. Non indispensabile al funzionamento di Windows.",
+      "warning": "",
+      "sources": [
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "dell.mobileconnect",
+      "name": "Dell Mobile Connect",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [
+          "DellInc.DellMobileConnect"
+        ],
+        "desktop_names": [
+          "Dell Mobile Connect"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Dell Inc.",
+          "Dell",
+          "Dell Technologies",
+          "Dell Technologies Inc."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Collegamento smartphone dismesso da Dell.",
+      "warning": "",
+      "sources": [
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "dell.optimizer",
+      "name": "Dell Optimizer",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [
+          "DellInc.DellOptimizer"
+        ],
+        "desktop_names": [
+          "Dell Optimizer",
+          "Dell Optimizer Core",
+          "Dell Optimizer Service",
+          "DellOptimizerUI",
+          "Dell Precision Optimizer"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Dell Inc.",
+          "Dell",
+          "Dell Technologies",
+          "Dell Technologies Inc."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility del produttore preinstallata: aggiornamenti, supporto o personalizzazione. Non indispensabile al funzionamento di Windows.",
+      "warning": "Ottimizzazioni automatiche di audio, batteria e prestazioni: alcuni utenti le apprezzano.",
+      "sources": [
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "dell.pair",
+      "name": "Dell Pair",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Dell Pair"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Dell Inc.",
+          "Dell",
+          "Dell Technologies",
+          "Dell Technologies Inc."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Abbinamento di periferiche Dell.",
+      "warning": "Utile se il cliente usa mouse/tastiere/cuffie Dell.",
+      "sources": [
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "dell.partnerpromo",
+      "name": "Dell Partner Promo",
+      "category": "promotion",
+      "match": {
+        "appx_names": [
+          "DellInc.PartnerPromo"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": true,
+      "reason": "Software promozionale o di registrazione preinstallato dal produttore, senza funzioni per l'hardware.",
+      "warning": "",
+      "sources": [
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "dell.peripheralmanager",
+      "name": "Dell Peripheral Manager / Display Manager",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Dell Peripheral Manager",
+          "Dell Display Manager",
+          "Dell Display Manager 2.0",
+          "Dell Display Manager 2.1",
+          "Dell Display Manager 2.2",
+          "Dell Display and Peripheral Manager"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Dell Inc.",
+          "Dell",
+          "Dell Technologies",
+          "Dell Technologies Inc."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Necessario per configurare periferiche e monitor Dell.",
+      "sources": [
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "dell.powermanager",
+      "name": "Dell Power Manager",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "DellInc.DellPowerManager"
+        ],
+        "desktop_names": [
+          "Dell Power Manager",
+          "Dell Power Manager Service",
+          "Dell Command | Power Manager"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Dell Inc.",
+          "Dell",
+          "Dell Technologies",
+          "Dell Technologies Inc."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Gestione profili termici e carica batteria.",
+      "sources": [
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "dell.supportassist",
+      "name": "Dell SupportAssist",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [
+          "DellInc.DellSupportAssistforPCs",
+          "Dell.SupportAssistforPCs"
+        ],
+        "desktop_names": [
+          "Dell SupportAssist",
+          "Dell SupportAssist Remediation",
+          "Dell SupportAssistAgent",
+          "Dell Update - SupportAssist Update Plugin"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Dell Inc.",
+          "Dell",
+          "Dell Technologies",
+          "Dell Technologies Inc."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility del produttore preinstallata: aggiornamenti, supporto o personalizzazione. Non indispensabile al funzionamento di Windows.",
+      "warning": "Fornisce aggiornamenti driver/BIOS Dell e diagnostica: rimuovere solo se gli aggiornamenti sono gestiti in altro modo. Rimuovere anche i plugin collegati.",
+      "sources": [
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
+        "https://github.com/arcadesdude/BRU",
+        "https://www.dell.com/support/kbdoc/en-us/000177325/how-to-uninstall-supportassist"
+      ]
+    },
+    {
+      "id": "dell.waves",
+      "name": "Waves MaxxAudio Pro for Dell",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "WavesAudio.MaxxAudioProforDell2019",
+          "WavesAudio.MaxxAudioProforDell2020"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Gestione audio (equalizzatore, rilevamento cuffie) su molti Dell: rimuoverla puo' peggiorare l'audio.",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    }
+  ]
 }

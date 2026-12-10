@@ -1,6 +1,368 @@
 {
   "format": "ferrum-machina-bloatdb",
-  "schema": 1,
-  "version": "0.1.0",
-  "entries": []
+  "schema": 2,
+  "version": "0.2.0",
+  "entries": [
+    {
+      "id": "asus.armourycrate",
+      "name": "Armoury Crate",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "B9ECED6F.ArmouryCrate"
+        ],
+        "desktop_names": [
+          "ARMOURY CRATE Lite Service",
+          "Armoury Crate Service",
+          "ASUS Framework Service",
+          "ROG Live Service",
+          "AURA lighting effect add-on",
+          "AURA lighting effect add-on x64"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Gestisce ventole, illuminazione RGB, profili prestazioni e GPU su ROG/TUF. Per una rimozione completa ASUS fornisce 'Armoury Crate Uninstall Tool'.",
+      "sources": [
+        "https://rog.asus.com/articles/guides/armoury-crate-vs-myasus-vs-gpu-tweak-iii-whats-the-difference-between-asus-software/",
+        "https://www.asus.com/support/faq/1041654/"
+      ]
+    },
+    {
+      "id": "asus.businessmanager",
+      "name": "ASUS Business Manager",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "ASUS Business Manager"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility del produttore preinstallata: aggiornamenti, supporto o personalizzazione. Non indispensabile al funzionamento di Windows.",
+      "warning": "",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "asus.giftbox",
+      "name": "ASUS GiftBox",
+      "category": "promotion",
+      "match": {
+        "appx_names": [
+          "B9ECED6F.ASUSGIFTBOX"
+        ],
+        "desktop_names": [
+          "ASUS GiftBox",
+          "ASUS GIFTBOX Service"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": true,
+      "reason": "Vetrina di app sponsorizzate ASUS.",
+      "warning": "",
+      "sources": [
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "asus.glidex",
+      "name": "ASUS GlideX",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [
+          "B9ECED6F.Glidex"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Condivisione schermo tra telefono e PC.",
+      "warning": "",
+      "sources": [
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "asus.liveupdate",
+      "name": "ASUS Live Update (vecchio)",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "ASUS Live Update"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility del produttore preinstallata: aggiornamenti, supporto o personalizzazione. Non indispensabile al funzionamento di Windows.",
+      "warning": "",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "asus.myasus",
+      "name": "MyASUS",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "B9ECED6F.ASUSPCAssistant"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Centro di controllo ASUS: aggiornamenti, batteria, audio, display.",
+      "warning": "ATTENZIONE: su molti modelli gestisce la carica della batteria (limite 60/80%), le modalita' ventola e funzioni di tastiera. Se rimosso resta reinstallabile dal Microsoft Store.",
+      "sources": [
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/arcadesdude/BRU",
+        "https://www.asus.com/support/faq/1038301/"
+      ]
+    },
+    {
+      "id": "asus.registration",
+      "name": "ASUS Product Registration",
+      "category": "promotion",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "ASUS Product Register Program",
+          "ASUS Product Registration",
+          "ASUS Welcome"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": true,
+      "reason": "Software promozionale o di registrazione preinstallato dal produttore, senza funzioni per l'hardware.",
+      "warning": "",
+      "sources": [
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "asus.screenxpert",
+      "name": "ScreenXpert / ScreenPad Master",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "B9ECED6F.ScreenPadMaster"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Necessario per ScreenPad e doppio schermo sui modelli che li hanno.",
+      "sources": [
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "asus.smartgesture",
+      "name": "ASUS Smart Gesture",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "ASUS Smart Gesture"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "ATTENZIONE: driver/gesture del touchpad sui portatili ASUS meno recenti.",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "asus.splendid",
+      "name": "ASUS Splendid / Tru2Life",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "ASUS Splendid Video Enhancement Technology",
+          "ASUS Tru2Life"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Profili colore del display.",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "asus.webstorage",
+      "name": "ASUS WebStorage",
+      "category": "promotion",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "ASUS WebStorage"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": true,
+      "reason": "Servizio cloud ASUS dismesso.",
+      "warning": "",
+      "sources": [
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/arcadesdude/BRU"
+      ]
+    }
+  ]
 }

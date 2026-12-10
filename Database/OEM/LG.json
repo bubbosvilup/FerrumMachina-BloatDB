@@ -1,6 +1,45 @@
 {
   "format": "ferrum-machina-bloatdb",
-  "schema": 1,
-  "version": "0.1.0",
-  "entries": []
+  "schema": 2,
+  "version": "0.2.0",
+  "entries": [
+    {
+      "id": "lg.monitorapp",
+      "name": "LG Monitor / Control Center",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "LGElectronics.LGMonitorApp",
+          "LGElectronics.LGControlCenter"
+        ],
+        "desktop_names": [
+          "LG Control Center",
+          "LG Update",
+          "LG Easy Guide",
+          "LG Reader Mode",
+          "LG Smart Assistant"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "LG Electronics Inc.",
+          "LG Electronics"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "",
+      "sources": [
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json"
+      ]
+    }
+  ]
 }
