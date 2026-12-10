@@ -12,7 +12,7 @@ Database pubblico di bloatware per **FM Debloat Modern** (Windows 10/11). Contie
 | `Database/Universal.json` | Promozioni e giochi di terze parti, antivirus in prova, PUP/bundleware, Office/OneDrive/Teams |
 | `Database/Windows10.json` | App Microsoft opzionali nate con Windows 10 (valide anche su 11 aggiornati) |
 | `Database/Windows11.json` | App Microsoft introdotte con Windows 11 o distribuite di recente |
-| `Database/OEM/*.json` | Software dei produttori: HP, Dell, Lenovo, ASUS, Acer, MSI, Samsung, Toshiba/Dynabook, Fujitsu, Huawei, LG, Microsoft Surface, componenti Intel/Realtek/Dolby |
+| `Database/OEM/*.json` | Software dei produttori: HP, Dell, Lenovo, ASUS, Acer, MSI, Samsung, Toshiba/Dynabook, Fujitsu, Huawei, LG, Razer, GIGABYTE/AORUS, Microsoft Surface, componenti Intel/Realtek/Dolby/Dirac |
 | `Database/Models/` | Regole per famiglie e modelli specifici (vuoto: da popolare con evidenze) |
 
 ## Aggiornare il database

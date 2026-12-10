@@ -1,8 +1,40 @@
 {
   "format": "ferrum-machina-bloatdb",
   "schema": 2,
-  "version": "0.2.0",
+  "version": "0.3.0",
   "entries": [
+    {
+      "id": "asus.aisuite",
+      "name": "ASUS AI Suite",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [],
+        "desktop_name_prefixes": [
+          "AI Suite"
+        ],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Controllo ventole e overclock su schede madri ASUS: versioni vecchie causano instabilita'.",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
     {
       "id": "asus.armourycrate",
       "name": "Armoury Crate",
@@ -17,9 +49,15 @@
           "ASUS Framework Service",
           "ROG Live Service",
           "AURA lighting effect add-on",
-          "AURA lighting effect add-on x64"
+          "AURA lighting effect add-on x64",
+          "AURA",
+          "AURA Service",
+          "Armoury Crate",
+          "ROG Font Installer"
         ],
-        "desktop_name_prefixes": [],
+        "desktop_name_prefixes": [
+          "Armoury Crate"
+        ],
         "publishers": [
           "ASUSTeK COMPUTER INC.",
           "ASUS",
@@ -70,6 +108,131 @@
       },
       "recommended": false,
       "reason": "Utility del produttore preinstallata: aggiornamenti, supporto o personalizzazione. Non indispensabile al funzionamento di Windows.",
+      "warning": "",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "asus.customhotkey",
+      "name": "ROG CustomHotKey",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "ROG CustomHotKey"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Tasti personalizzabili sui ROG.",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "asus.driverhub",
+      "name": "ASUS DriverHub",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "ASUS DriverHub"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Aggiornamento driver per schede madri ASUS (PC desktop).",
+      "warning": "Ha avuto vulnerabilita' note: se tenuto, va aggiornato. Rimuoverlo non toglie i driver installati.",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "asus.expertwidget",
+      "name": "ASUS ExpertWidget",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "B9ECED6F.ASUSExpertWidget"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "ATTENZIONE: definisce i tasti F1-F4 sugli ExpertBook.",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
+      "id": "asus.gamefirst",
+      "name": "ASUS GameFirst",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [],
+        "desktop_name_prefixes": [
+          "ASUS GameFirst",
+          "GameFirst"
+        ],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Ottimizzatore di rete ASUS, superfluo.",
       "warning": "",
       "sources": [
         "https://github.com/arcadesdude/BRU"
@@ -137,6 +300,75 @@
       "warning": "",
       "sources": [
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "asus.gputweak",
+      "name": "ASUS GPU Tweak",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [],
+        "desktop_name_prefixes": [
+          "ASUS GPU Tweak"
+        ],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Overclock/monitoraggio schede video ASUS.",
+      "sources": [
+        "https://rog.asus.com/articles/guides/armoury-crate-vs-myasus-vs-gpu-tweak-iii-whats-the-difference-between-asus-software/"
+      ]
+    },
+    {
+      "id": "asus.legacypromo",
+      "name": "ASUS Hello / ZenAnywhere / Device Activation / Sync (vecchi)",
+      "category": "promotion",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "ASUS Hello",
+          "ASUS ZenAnywhere",
+          "ASUS Device Activation",
+          "ASUS Sync",
+          "ASUS Install",
+          "Vibe Fun Center"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": true,
+      "reason": "App ASUS promozionali o dismesse.",
+      "warning": "",
+      "sources": [
         "https://github.com/arcadesdude/BRU"
       ]
     },
@@ -294,6 +526,39 @@
       "recommended": false,
       "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
       "warning": "ATTENZIONE: driver/gesture del touchpad sui portatili ASUS meno recenti.",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "asus.sonic",
+      "name": "ASUS Sonic Studio / Sonic Radar",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [],
+        "desktop_name_prefixes": [
+          "Sonic Studio",
+          "Sonic Radar"
+        ],
+        "publishers": [
+          "ASUSTeK COMPUTER INC.",
+          "ASUS",
+          "ASUSTek Computer Inc"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Effetti audio ROG: rimuoverli puo' peggiorare l'audio.",
       "sources": [
         "https://github.com/arcadesdude/BRU"
       ]

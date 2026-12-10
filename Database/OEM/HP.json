@@ -1,7 +1,7 @@
 {
   "format": "ferrum-machina-bloatdb",
   "schema": 2,
-  "version": "0.2.0",
+  "version": "0.3.0",
   "entries": [
     {
       "id": "hp.3ddriveguard",
@@ -40,7 +40,7 @@
     },
     {
       "id": "hp.aiexperience",
-      "name": "HP AI Experience Center",
+      "name": "HP AI Companion / AI Experience Center",
       "category": "oem_utility",
       "match": {
         "appx_names": [
@@ -224,6 +224,43 @@
       ]
     },
     {
+      "id": "hp.customerexperience",
+      "name": "HP Customer Experience / Feedback / Odometer (telemetria)",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "HP Customer Experience Enhancements",
+          "HP Customer Feedback",
+          "HP Odometer"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "HP Inc.",
+          "HP",
+          "HP Inc",
+          "Hewlett-Packard Company",
+          "Hewlett-Packard",
+          "HP Development Company, L.P."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Servizio di telemetria o analisi del produttore, senza funzioni visibili per l'utente.",
+      "warning": "",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
       "id": "hp.documentation",
       "name": "HP Documentation",
       "category": "oem_utility",
@@ -287,6 +324,42 @@
       "sources": [
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "hp.eprint",
+      "name": "HP ePrint",
+      "category": "optional_app",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "HP ePrint",
+          "HP ePrint SW"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "HP Inc.",
+          "HP",
+          "HP Inc",
+          "Hewlett-Packard Company",
+          "Hewlett-Packard",
+          "HP Development Company, L.P."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Vecchio software HP per stampa via e-mail.",
+      "warning": "Verificare che il cliente non lo usi per stampare.",
+      "sources": [
         "https://github.com/arcadesdude/BRU"
       ]
     },
@@ -370,7 +443,11 @@
           "HP Insights",
           "HP Insights Analytics",
           "HP Insights Analytics - Dependencies",
-          "HP Insights Analytics Service"
+          "HP Insights Analytics Service",
+          "WXP Insights",
+          "WXP Insights Agent",
+          "WXP Insights Analytics",
+          "HP Smart Support"
         ],
         "desktop_name_prefixes": [],
         "publishers": [
@@ -440,6 +517,78 @@
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
         "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "hp.legacytools",
+      "name": "HP Velocity / Sure Connect / Battery Recall (vecchi)",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "HP Velocity",
+          "HP Sure Connect",
+          "HP Battery Recall Utility"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "HP Inc.",
+          "HP",
+          "HP Inc",
+          "Hewlett-Packard Company",
+          "Hewlett-Packard",
+          "HP Development Company, L.P."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility HP di vecchia generazione, dismesse o superflue.",
+      "warning": "",
+      "sources": [
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "hp.macaddress",
+      "name": "HP MAC Address Manager",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "HP MAC Address Manager"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "HP Inc.",
+          "HP",
+          "HP Inc",
+          "Hewlett-Packard Company",
+          "Hewlett-Packard",
+          "HP Development Company, L.P."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
+      "warning": "Gestisce il MAC passthrough con dock HP: in ambienti aziendali con filtro MAC puo' servire.",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
       ]
     },
     {
@@ -852,7 +1001,8 @@
         ],
         "desktop_names": [
           "HP Support Assistant",
-          "HP Support Solutions Framework"
+          "HP Support Solutions Framework",
+          "HP Support Framework"
         ],
         "desktop_name_prefixes": [],
         "publishers": [
@@ -881,6 +1031,41 @@
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
         "https://github.com/arcadesdude/BRU",
         "https://support.hp.com/us-en/help/hp-support-assistant"
+      ]
+    },
+    {
+      "id": "hp.systemdefaults",
+      "name": "HP System Default Settings",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "HP System Default Settings"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "HP Inc.",
+          "HP",
+          "HP Inc",
+          "Hewlett-Packard Company",
+          "Hewlett-Packard",
+          "HP Development Company, L.P."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Componente HP che applica impostazioni predefinite di fabbrica.",
+      "warning": "",
+      "sources": [
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
       ]
     },
     {
@@ -991,7 +1176,9 @@
       "name": "HP Wolf Security / Sure Sense (suite di sicurezza)",
       "category": "security_trial",
       "match": {
-        "appx_names": [],
+        "appx_names": [
+          "AD2F1837.HPSureShieldAI"
+        ],
         "desktop_names": [
           "HP Wolf Security",
           "HP Wolf Security - Console",
@@ -999,7 +1186,11 @@
           "HP Wolf Security Application Support for Sure Sense",
           "HP Wolf Security Application Support for Windows",
           "HP Sure Sense Installer",
-          "HP Client Security Manager"
+          "HP Sure Sense",
+          "HP Sure Run",
+          "HP Sure Run Module",
+          "HP Client Security Manager",
+          "HP ProtectTools Security Manager"
         ],
         "desktop_name_prefixes": [
           "HP Wolf Security Application Support for Chrome"

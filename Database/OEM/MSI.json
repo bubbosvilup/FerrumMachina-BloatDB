@@ -1,7 +1,7 @@
 {
   "format": "ferrum-machina-bloatdb",
   "schema": 2,
-  "version": "0.2.0",
+  "version": "0.3.0",
   "entries": [
     {
       "id": "msi.appplayer",
@@ -17,6 +17,8 @@
           "Micro-Star International Co., Ltd.",
           "MSI",
           "Micro-Star INT'L CO., LTD.",
+          "Micro-Star International",
+          "MICRO-STAR INT'L,.LTD.",
           "BlueStack Systems, Inc.",
           "BlueStack Systems"
         ]
@@ -52,7 +54,9 @@
         "publishers": [
           "Micro-Star International Co., Ltd.",
           "MSI",
-          "Micro-Star INT'L CO., LTD."
+          "Micro-Star INT'L CO., LTD.",
+          "Micro-Star International",
+          "MICRO-STAR INT'L,.LTD."
         ]
       },
       "scope": {
@@ -90,7 +94,9 @@
         "publishers": [
           "Micro-Star International Co., Ltd.",
           "MSI",
-          "Micro-Star INT'L CO., LTD."
+          "Micro-Star INT'L CO., LTD.",
+          "Micro-Star International",
+          "MICRO-STAR INT'L,.LTD."
         ]
       },
       "scope": {
