@@ -1,7 +1,7 @@
 {
   "format": "ferrum-machina-bloatdb",
   "schema": 2,
-  "version": "0.3.0",
+  "version": "0.4.0",
   "entries": [
     {
       "id": "hp.3ddriveguard",
@@ -1251,6 +1251,152 @@
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
         "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "hp.displaycenter",
+      "name": "HP Display Center",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "AD2F1837.HPDisplayCenter"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "App HP per impostazioni dei monitor HP (luminosità, modalità colore, aggiornamento firmware del monitor).",
+      "warning": "Serve per configurare i monitor HP collegati: conservarla se il cliente usa un monitor HP.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9nt6fq9kqf90",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NT6FQ9KQF90"
+      ]
+    },
+    {
+      "id": "hp.programmablekey",
+      "name": "HP Programmable Key",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "AD2F1837.HPProgrammableKey"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Configura il tasto programmabile presente su alcune tastiere e notebook HP.",
+      "warning": "Senza l'app il tasto programmabile non esegue le azioni assegnate.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9mw15f21r5g8",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9MW15F21R5G8"
+      ]
+    },
+    {
+      "id": "hp.accessorycenter",
+      "name": "HP Accessory Center",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "AD2F1837.HPAccessoryCenter"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Gestione di mouse, tastiere e cuffie HP (tasti, firmware, batteria).",
+      "warning": "Necessaria per personalizzare gli accessori HP; senza accessori HP è superflua.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9p87fcqvtc59",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9P87FCQVTC59"
+      ]
+    },
+    {
+      "id": "hp.quickpair",
+      "name": "HP Quick Pair",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "AD2F1837.8408B35F58B0"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Abbinamento rapido Bluetooth degli accessori HP.",
+      "warning": "Gli accessori restano abbinabili dalle Impostazioni di Windows.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9p7m6z4t444v",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9P7M6Z4T444V"
+      ]
+    },
+    {
+      "id": "hp.cloudrecovery",
+      "name": "HP Cloud Recovery Tool",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [
+          "AD2F1837.HPCloudRecoveryTool"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Strumento HP per creare una chiavetta di ripristino scaricando l'immagine di fabbrica.",
+      "warning": "Strumento di ripristino: di norma conservarlo, serve per reinstallare l'immagine HP.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9mtks9pr7r3n",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9MTKS9PR7R3N",
+        "https://github.com/microsoft/winget-pkgs/tree/master/manifests/h/HP/HPCloudRecoveryTool"
       ]
     }
   ]

@@ -1,7 +1,7 @@
 {
   "format": "ferrum-machina-bloatdb",
   "schema": 2,
-  "version": "0.3.0",
+  "version": "0.4.0",
   "entries": [
     {
       "id": "msi.appplayer",
@@ -83,7 +83,8 @@
       "match": {
         "appx_names": [
           "9426MICRO-STARINTERNATION.MSICenter",
-          "9426MICRO-STARINTERNATION.DragonCenter"
+          "9426MICRO-STARINTERNATION.DragonCenter",
+          "9426MICRO-STARINTERNATION.MSICenterS"
         ],
         "desktop_names": [
           "MSI Center",
@@ -113,7 +114,9 @@
       "warning": "Gestisce ventole, profili prestazioni, illuminazione e batteria sui PC MSI.",
       "sources": [
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
-        "https://www.msi.com/Landing/MSI-Center"
+        "https://www.msi.com/Landing/MSI-Center",
+        "https://apps.microsoft.com/detail/9n16zdnsns37",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9N16ZDNSNS37"
       ]
     },
     {
@@ -149,6 +152,35 @@
       "warning": "Effetti audio: rimuoverli puo' peggiorare l'audio. Alcuni utenti lo rimuovono per problemi di stabilita'.",
       "sources": [
         "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "msi.creatorcenter",
+      "name": "MSI Creator Center",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "9426MICRO-STARINTERNATION.CreatorCenter"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Profili prestazionali e colore per i notebook MSI Creator.",
+      "warning": "Conservarla sui modelli Creator se il cliente usa i profili.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9n218q6czmp1",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9N218Q6CZMP1"
       ]
     }
   ]

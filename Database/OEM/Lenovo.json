@@ -1,7 +1,7 @@
 {
   "format": "ferrum-machina-bloatdb",
   "schema": 2,
-  "version": "0.3.0",
+  "version": "0.4.0",
   "entries": [
     {
       "id": "lenovo.ainow",
@@ -310,7 +310,9 @@
         "desktop_names": [
           "Ready For Assistant",
           "Lenovo Ready For",
-          "Ready For"
+          "Ready For",
+          "Smart Connect",
+          "Ready For Assistant / Smart Connect"
         ],
         "desktop_name_prefixes": [],
         "publishers": [
@@ -318,7 +320,9 @@
           "Lenovo",
           "Lenovo Inc.",
           "Lenovo (Beijing) Limited",
-          "Motorola Mobility LLC"
+          "Motorola Mobility LLC",
+          "Motorola",
+          "(C) Motorola"
         ]
       },
       "scope": {
@@ -334,7 +338,10 @@
       "reason": "Collegamento tra smartphone Motorola/Lenovo e PC.",
       "warning": "Utile se il cliente ha uno smartphone Motorola.",
       "sources": [
-        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
+        "https://apps.microsoft.com/detail/xp8jrf5sxv03zm",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/XP8JRF5SXV03ZM",
+        "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Motorola/ReadyForAssistant"
       ]
     },
     {
@@ -862,6 +869,95 @@
       "warning": "Profili colore del display su alcuni Lenovo: rimuoverlo puo' alterare la resa dei colori.",
       "sources": [
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
+      "id": "lenovo.displaycontrolcenter",
+      "name": "Lenovo Display Control Center",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "E046963F.LenovoDisplayControlCenter"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Impostazioni dei monitor Lenovo collegati (colore, luminosità, firmware).",
+      "warning": "Superflua senza monitor Lenovo.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9n6pgt5dkqfq",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9N6PGT5DKQFQ"
+      ]
+    },
+    {
+      "id": "lenovo.accessoriesdisplay",
+      "name": "Lenovo Accessories and Display Manager",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Lenovo Accessories and Display Manager"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Lenovo Group Ltd."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Gestione di accessori e monitor Lenovo (versione desktop).",
+      "warning": "Superflua senza accessori o monitor Lenovo.",
+      "sources": [
+        "https://apps.microsoft.com/detail/xp8cjs4gf2r4qs",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/XP8CJS4GF2R4QS"
+      ]
+    },
+    {
+      "id": "lenovo.pensettings",
+      "name": "Lenovo Pen Settings",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "WacomTechnologyCorp.157535B83C264"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Impostazioni della penna Lenovo (Wacom) su convertibili e tablet.",
+      "warning": "Senza l'app si perdono pulsanti e sensibilità personalizzati della penna.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9mvlwt5dmskr",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9MVLWT5DMSKR"
       ]
     }
   ]

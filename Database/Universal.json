@@ -1,7 +1,7 @@
 {
   "format": "ferrum-machina-bloatdb",
   "schema": 2,
-  "version": "0.3.0",
+  "version": "0.4.0",
   "entries": [
     {
       "id": "ms.bingbar",
@@ -1020,7 +1020,8 @@
         ],
         "desktop_name_prefixes": [],
         "publishers": [
-          "ExpressVPN"
+          "ExpressVPN",
+          "Expressco Services, LLC"
         ]
       },
       "scope": {
@@ -1036,7 +1037,10 @@
       "reason": "Software promozionale o in prova preinstallato dal produttore.",
       "warning": "Se il cliente ha un abbonamento ExpressVPN, non rimuovere.",
       "sources": [
-        "https://www.expressvpn.com/support/troubleshooting/uninstall-expressvpn-app/"
+        "https://www.expressvpn.com/support/troubleshooting/uninstall-expressvpn-app/",
+        "https://apps.microsoft.com/detail/xp9m14xf781p6r",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/XP9M14XF781P6R",
+        "https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/ExpressVPN/ExpressVPN"
       ]
     },
     {
@@ -1868,7 +1872,8 @@
       "category": "promotion",
       "match": {
         "appx_names": [
-          "flaregamesGmbH.RoyalRevolt2"
+          "flaregamesGmbH.RoyalRevolt2",
+          "flaregamesGmbH.RoyalRevolt"
         ],
         "desktop_names": [],
         "desktop_name_prefixes": [],
@@ -2328,7 +2333,8 @@
       "match": {
         "appx_names": [],
         "desktop_names": [
-          "CCleaner"
+          "CCleaner",
+          "CCleaner 7"
         ],
         "desktop_name_prefixes": [],
         "publishers": [
@@ -2351,7 +2357,9 @@
       "warning": "Se il cliente lo usa consapevolmente, conservarlo.",
       "sources": [
         "https://learn.microsoft.com/en-us/defender-endpoint/detect-block-potentially-unwanted-apps-microsoft-defender-antivirus",
-        "https://learn.microsoft.com/en-us/defender-xdr/criteria"
+        "https://learn.microsoft.com/en-us/defender-xdr/criteria",
+        "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Piriform/CCleaner",
+        "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Piriform/CCleaner/Slim"
       ]
     },
     {
@@ -2844,7 +2852,9 @@
       "name": "Avast / AVG Antivirus (gratuito o in prova)",
       "category": "security_trial",
       "match": {
-        "appx_names": [],
+        "appx_names": [
+          "51CA791E.AvastAntivirusDownloadCenter"
+        ],
         "desktop_names": [
           "Avast Free Antivirus",
           "Avast Premium Security",
@@ -2873,7 +2883,11 @@
       "reason": "Antivirus gratuito spesso installato in bundle con altri programmi (CCleaner, driver).",
       "warning": "Se il cliente ha scelto o pagato Avast/AVG, non rimuovere.",
       "sources": [
-        "https://learn.microsoft.com/en-us/defender-endpoint/detect-block-potentially-unwanted-apps-microsoft-defender-antivirus"
+        "https://learn.microsoft.com/en-us/defender-endpoint/detect-block-potentially-unwanted-apps-microsoft-defender-antivirus",
+        "https://apps.microsoft.com/detail/9nblggh5xg3k",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NBLGGH5XG3K",
+        "https://apps.microsoft.com/detail/xpdnzjfncr1b07",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/XPDNZJFNCR1B07"
       ]
     },
     {
@@ -2990,6 +3004,161 @@
       "sources": [
         "https://support.norton.com/sp/en/us/home/current/solutions/v60392881",
         "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "promo.avast-cleanup",
+      "name": "Avast Cleanup",
+      "category": "promotion",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Avast Cleanup Premium",
+          "Avast Cleanup"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Avast Software",
+          "Gen Digital Inc."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Pulizia e ottimizzazione Avast a pagamento, spesso installata in prova insieme all'antivirus Avast.",
+      "warning": "Se il cliente ha acquistato la licenza, conservarla.",
+      "sources": [
+        "https://apps.microsoft.com/detail/xp9kn6zfrx08wd",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/XP9KN6ZFRX08WD"
+      ]
+    },
+    {
+      "id": "promo.onecalendar",
+      "name": "One Calendar",
+      "category": "promotion",
+      "match": {
+        "appx_names": [
+          "64885BlueEdge.OneCalendar"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": true,
+      "reason": "App calendario di terze parti distribuita come app promozionale.",
+      "warning": "",
+      "sources": [
+        "https://apps.microsoft.com/detail/9wzdncrdr0sf",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9WZDNCRDR0SF",
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "promo.hulu",
+      "name": "Hulu",
+      "category": "promotion",
+      "match": {
+        "appx_names": [
+          "HULULLC.HULUPLUS"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": true,
+      "reason": "App di streaming sponsorizzata.",
+      "warning": "",
+      "sources": [
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json"
+      ]
+    },
+    {
+      "id": "ms.loop",
+      "name": "Microsoft Loop",
+      "category": "optional_app",
+      "match": {
+        "appx_names": [
+          "Microsoft.MicrosoftLoop"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "App Microsoft per spazi di lavoro collaborativi Loop.",
+      "warning": "Serve solo a chi usa Loop con un account Microsoft 365.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9p1hq5tqzmgd",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9P1HQ5TQZMGD"
+      ]
+    },
+    {
+      "id": "ms.bingwallpaper",
+      "name": "Bing Wallpaper",
+      "category": "optional_app",
+      "match": {
+        "appx_names": [
+          "Microsoft.BingWallpaper"
+        ],
+        "desktop_names": [
+          "Bing Wallpaper"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Microsoft Corporation"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Cambia ogni giorno lo sfondo con l'immagine di Bing; promosso da Bing.com e dalle offerte Microsoft.",
+      "warning": "Il cliente potrebbe averlo installato apposta.",
+      "sources": [
+        "https://apps.microsoft.com/detail/xpfp7f8rl7mb1w",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/XPFP7F8RL7MB1W",
+        "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/BingWallpaper"
       ]
     }
   ]
