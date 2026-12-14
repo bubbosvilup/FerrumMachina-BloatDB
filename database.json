@@ -1,7 +1,7 @@
 {
   "format": "ferrum-machina-bloatdb",
   "schema": 2,
-  "version": "0.3.0",
+  "version": "0.4.0",
   "entries": [
     {
       "id": "acer.carecenter",
@@ -250,6 +250,35 @@
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
         "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "acer.predatorsense",
+      "name": "PredatorSense",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "AcerIncorporated.PredatorSenseV30"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Controllo di ventole, overclock e illuminazione dei PC Acer Predator.",
+      "warning": "Sui Predator gestisce ventole e profili prestazionali: conservarla se il cliente gioca.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9mwxq15jq4xr",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9MWXQ15JQ4XR"
       ]
     },
     {
@@ -732,6 +761,35 @@
       ]
     },
     {
+      "id": "asus.keyboardhotkeys",
+      "name": "ASUS Keyboard Hotkeys",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "B9ECED6F.ASUSKeyboardHotkeys"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Gestisce i tasti funzione e le scorciatoie della tastiera dei notebook ASUS.",
+      "warning": "Rimuovendola alcuni tasti Fn (es. microfono, schermo) possono smettere di funzionare.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9pk20dg5fb6b",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9PK20DG5FB6B"
+      ]
+    },
+    {
       "id": "asus.legacypromo",
       "name": "ASUS Hello / ZenAnywhere / Device Activation / Sync (vecchi)",
       "category": "promotion",
@@ -831,6 +889,35 @@
       ]
     },
     {
+      "id": "asus.proartcreatorhub",
+      "name": "ProArt Creator Hub",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "B9ECED6F.ProArtCreatorCenter"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Calibrazione colore, monitoraggio e profili di prestazione per i PC ProArt.",
+      "warning": "Su PC ProArt gestisce colore e prestazioni: conservarla se il cliente la usa.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9nm0hh6wdn7q",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NM0HH6WDN7Q"
+      ]
+    },
+    {
       "id": "asus.registration",
       "name": "ASUS Product Registration",
       "category": "promotion",
@@ -863,6 +950,35 @@
       "sources": [
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
         "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "asus.rog-gamevisual",
+      "name": "ROG GameVisual",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "B9ECED6F.ROGGameVisual"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Profili colore dello schermo per notebook ASUS ROG.",
+      "warning": "Si perdono i profili colore ROG; lo schermo continua a funzionare.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9phdjr2jnmg0",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9PHDJR2JNMG0"
       ]
     },
     {
@@ -990,6 +1106,64 @@
       "warning": "Profili colore del display.",
       "sources": [
         "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "asus.splendid-appx",
+      "name": "ASUS Splendid (app Store)",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "B9ECED6F.Splendid"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Modalità colore dello schermo dei notebook ASUS (versione AppX di Splendid).",
+      "warning": "Rimuovendola si perdono le modalità colore e il filtro luce blu di ASUS.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9nblggh406fq",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NBLGGH406FQ"
+      ]
+    },
+    {
+      "id": "asus.tufauracore",
+      "name": "TUF Aura Core",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "B9ECED6F.TUFAuraCore"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Illuminazione RGB della tastiera dei notebook ASUS TUF.",
+      "warning": "Senza l'app l'illuminazione della tastiera non è più personalizzabile.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9nnfl39xkxdn",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NNFL39XKXDN"
       ]
     },
     {
@@ -1184,11 +1358,13 @@
       "category": "oem_utility",
       "match": {
         "appx_names": [
-          "DellInc.DellDigitalDelivery"
+          "DellInc.DellDigitalDelivery",
+          "DellInc.AlienwareDigitalDelivery"
         ],
         "desktop_names": [
           "Dell Digital Delivery",
-          "Dell Digital Delivery Services"
+          "Dell Digital Delivery Services",
+          "Dell-Alienware Purchased Apps"
         ],
         "desktop_name_prefixes": [],
         "publishers": [
@@ -1214,7 +1390,11 @@
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
         "https://github.com/arcadesdude/BRU",
-        "https://www.dell.com/support/kbdoc/en-us/000126017/dell-digital-delivery"
+        "https://www.dell.com/support/kbdoc/en-us/000126017/dell-digital-delivery",
+        "https://apps.microsoft.com/detail/9pn5tfphg85x",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9PN5TFPHG85X",
+        "https://apps.microsoft.com/detail/xpfmgmpb9tlff6",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/XPFMGMPB9TLFF6"
       ]
     },
     {
@@ -1440,6 +1620,38 @@
       ]
     },
     {
+      "id": "dell.portraitdisplays-color",
+      "name": "PremierColor / CinemaColor for Dell",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "PortraitDisplays.DellPremierColor",
+          "PortraitDisplays.DellCinemaColor"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Profili colore dello schermo Dell (PremierColor, CinemaColor) di Portrait Displays.",
+      "warning": "Si perdono le modalità colore Dell; lo schermo continua a funzionare.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9n9pjgjg009k",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9N9PJGJG009K",
+        "https://apps.microsoft.com/detail/9nrbz5zfdv61",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NRBZ5ZFDV61"
+      ]
+    },
+    {
       "id": "dell.powermanager",
       "name": "Dell Power Manager",
       "category": "hardware_utility",
@@ -1476,6 +1688,39 @@
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
         "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "dell.smartbyte",
+      "name": "SmartByte Drivers and Services",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "SmartByte Drivers and Services"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Rivet Networks"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Software Rivet Networks preinstallato su Dell Inspiron per dare priorità al traffico video; segnalato per consumo di CPU e reinstallazioni automatiche.",
+      "warning": "Può essere reinstallato da Dell Update/SupportAssist. Su alcuni modelli gestisce la priorità di rete: verificare la connessione dopo la rimozione.",
+      "sources": [
+        "https://www.anandtech.com/show/11442",
+        "https://www.dell.com/community/Networking-Internet-Bluetooth/Beware-of-SmartByte/td-p/6130892",
+        "https://www.dell.com/community/Inspiron/Smartbyte-reinstalls-itself-How-to-make-it-stop/m-p/7280382",
+        "https://www.advanceduninstaller.com/SmartByte-Drivers-and-Services-6a183efcdf8c78cb3e7c3eafa64ec907-application.htm"
       ]
     },
     {
@@ -1518,6 +1763,35 @@
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
         "https://github.com/arcadesdude/BRU",
         "https://www.dell.com/support/kbdoc/en-us/000177325/how-to-uninstall-supportassist"
+      ]
+    },
+    {
+      "id": "dell.touchpadassistant",
+      "name": "Dell Touchpad Assistant",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "C1E561A0.DellTouchpadAssistant"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Impostazioni avanzate del touchpad ALPS su notebook Dell.",
+      "warning": "Le impostazioni base del touchpad restano nelle Impostazioni di Windows.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9n5gllfvs68r",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9N5GLLFVS68R"
       ]
     },
     {
@@ -1607,6 +1881,35 @@
       "sources": [
         "https://github.com/Sycnex/Windows10Debloater",
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
+      "id": "dynabook.supportutility",
+      "name": "dynabook Support Utility",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [
+          "7906AAC0.dynabookSupportUtility"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Informazioni di sistema e supporto dynabook.",
+      "warning": "Utile solo per l'assistenza dynabook.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9plv5dtb04kd",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9PLV5DTB04KD"
       ]
     },
     {
@@ -1746,6 +2049,35 @@
       ]
     },
     {
+      "id": "hp.accessorycenter",
+      "name": "HP Accessory Center",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "AD2F1837.HPAccessoryCenter"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Gestione di mouse, tastiere e cuffie HP (tasti, firmware, batteria).",
+      "warning": "Necessaria per personalizzare gli accessori HP; senza accessori HP è superflua.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9p87fcqvtc59",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9P87FCQVTC59"
+      ]
+    },
+    {
       "id": "hp.aiexperience",
       "name": "HP AI Companion / AI Experience Center",
       "category": "oem_utility",
@@ -1814,6 +2146,36 @@
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
         "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "hp.cloudrecovery",
+      "name": "HP Cloud Recovery Tool",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [
+          "AD2F1837.HPCloudRecoveryTool"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Strumento HP per creare una chiavetta di ripristino scaricando l'immagine di fabbrica.",
+      "warning": "Strumento di ripristino: di norma conservarlo, serve per reinstallare l'immagine HP.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9mtks9pr7r3n",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9MTKS9PR7R3N",
+        "https://github.com/microsoft/winget-pkgs/tree/master/manifests/h/HP/HPCloudRecoveryTool"
       ]
     },
     {
@@ -1965,6 +2327,35 @@
       "warning": "",
       "sources": [
         "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "hp.displaycenter",
+      "name": "HP Display Center",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "AD2F1837.HPDisplayCenter"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "App HP per impostazioni dei monitor HP (luminosità, modalità colore, aggiornamento firmware del monitor).",
+      "warning": "Serve per configurare i monitor HP collegati: conservarla se il cliente usa un monitor HP.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9nt6fq9kqf90",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NT6FQ9KQF90"
       ]
     },
     {
@@ -2567,6 +2958,35 @@
       ]
     },
     {
+      "id": "hp.programmablekey",
+      "name": "HP Programmable Key",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "AD2F1837.HPProgrammableKey"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Configura il tasto programmabile presente su alcune tastiere e notebook HP.",
+      "warning": "Senza l'app il tasto programmabile non esegue le azioni assegnate.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9mw15f21r5g8",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9MW15F21R5G8"
+      ]
+    },
+    {
       "id": "hp.quickdrop",
       "name": "HP QuickDrop",
       "category": "oem_utility",
@@ -2594,6 +3014,35 @@
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
         "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "hp.quickpair",
+      "name": "HP Quick Pair",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "AD2F1837.8408B35F58B0"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Abbinamento rapido Bluetooth degli accessori HP.",
+      "warning": "Gli accessori restano abbinabili dalle Impostazioni di Windows.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9p7m6z4t444v",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9P7M6Z4T444V"
       ]
     },
     {
@@ -2961,6 +3410,35 @@
       ]
     },
     {
+      "id": "huawei.histen",
+      "name": "Huawei Histen",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "HuaweiPC.Huawei-Histen"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Effetti audio Huawei Histen per i notebook MateBook.",
+      "warning": "Rimuovendola cambia la resa audio degli altoparlanti.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9nt4gxmcr355",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NT4GXMCR355"
+      ]
+    },
+    {
       "id": "huawei.pcmanager",
       "name": "HUAWEI PC Manager",
       "category": "hardware_utility",
@@ -3031,7 +3509,8 @@
       "match": {
         "appx_names": [
           "AppUp.IntelGraphicsExperience",
-          "AppUp.IntelArcSoftware"
+          "AppUp.IntelArcSoftware",
+          "AppUp.IntelGraphicsCommandCenterBeta"
         ],
         "desktop_names": [],
         "desktop_name_prefixes": [],
@@ -3050,7 +3529,39 @@
       "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
       "warning": "Pannello di controllo grafico Intel: rimuoverlo non disinstalla il driver ma toglie le impostazioni avanzate.",
       "sources": [
-        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
+        "https://apps.microsoft.com/detail/9nmr79ztjftc",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NMR79ZTJFTC"
+      ]
+    },
+    {
+      "id": "intel.killer",
+      "name": "Killer Intelligence Center",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "RivetNetworks.KillerControlCenter"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Gestione delle schede di rete Intel Killer (priorità del traffico, statistiche).",
+      "warning": "Senza l'app la scheda funziona con il driver standard ma si perdono le funzioni Killer.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9pcwjks4jsn1",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9PCWJKS4JSN1",
+        "https://www.intel.com/content/www/us/en/support/articles/000094848/wireless.html"
       ]
     },
     {
@@ -3135,6 +3646,37 @@
       "warning": "Cancellazione rumore microfono su ExpertBook.",
       "sources": [
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
+      "id": "lenovo.accessoriesdisplay",
+      "name": "Lenovo Accessories and Display Manager",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Lenovo Accessories and Display Manager"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Lenovo Group Ltd."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Gestione di accessori e monitor Lenovo (versione desktop).",
+      "warning": "Superflua senza accessori o monitor Lenovo.",
+      "sources": [
+        "https://apps.microsoft.com/detail/xp8cjs4gf2r4qs",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/XP8CJS4GF2R4QS"
       ]
     },
     {
@@ -3235,6 +3777,35 @@
       "warning": "Impostazioni webcam (su alcuni modelli serve per la privacy shutter).",
       "sources": [
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
+      "id": "lenovo.displaycontrolcenter",
+      "name": "Lenovo Display Control Center",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "E046963F.LenovoDisplayControlCenter"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Impostazioni dei monitor Lenovo collegati (colore, luminosità, firmware).",
+      "warning": "Superflua senza monitor Lenovo.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9n6pgt5dkqfq",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9N6PGT5DKQFQ"
       ]
     },
     {
@@ -3370,6 +3941,35 @@
       ]
     },
     {
+      "id": "lenovo.pensettings",
+      "name": "Lenovo Pen Settings",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "WacomTechnologyCorp.157535B83C264"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Impostazioni della penna Lenovo (Wacom) su convertibili e tablet.",
+      "warning": "Senza l'app si perdono pulsanti e sensibilità personalizzati della penna.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9mvlwt5dmskr",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9MVLWT5DMSKR"
+      ]
+    },
+    {
       "id": "lenovo.qira",
       "name": "Lenovo Qira",
       "category": "oem_utility",
@@ -3444,7 +4044,9 @@
         "desktop_names": [
           "Ready For Assistant",
           "Lenovo Ready For",
-          "Ready For"
+          "Ready For",
+          "Smart Connect",
+          "Ready For Assistant / Smart Connect"
         ],
         "desktop_name_prefixes": [],
         "publishers": [
@@ -3452,7 +4054,9 @@
           "Lenovo",
           "Lenovo Inc.",
           "Lenovo (Beijing) Limited",
-          "Motorola Mobility LLC"
+          "Motorola Mobility LLC",
+          "Motorola",
+          "(C) Motorola"
         ]
       },
       "scope": {
@@ -3468,7 +4072,10 @@
       "reason": "Collegamento tra smartphone Motorola/Lenovo e PC.",
       "warning": "Utile se il cliente ha uno smartphone Motorola.",
       "sources": [
-        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
+        "https://apps.microsoft.com/detail/xp8jrf5sxv03zm",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/XP8JRF5SXV03ZM",
+        "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Motorola/ReadyForAssistant"
       ]
     },
     {
@@ -4005,7 +4612,8 @@
       "match": {
         "appx_names": [
           "LGElectronics.LGMonitorApp",
-          "LGElectronics.LGControlCenter"
+          "LGElectronics.LGControlCenter",
+          "LGElectronics.LGUpdateInstaller"
         ],
         "desktop_names": [
           "LG Control Center",
@@ -4033,7 +4641,99 @@
       "reason": "Utility collegata a funzioni hardware (tasti, audio, energia, ventole, display, penna).",
       "warning": "",
       "sources": [
-        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json"
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://apps.microsoft.com/detail/9ns1bb1x0d4k",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NS1BB1X0D4K"
+      ]
+    },
+    {
+      "id": "lg.powermanager",
+      "name": "LG PowerManager",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "LGElectronics.33990BCA1EA5F"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Profili energetici e batteria dei notebook LG gram.",
+      "warning": "Gestisce la carica della batteria sui gram: conservarla se usata.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9mwj6kbwqs31",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9MWJ6KBWQS31"
+      ]
+    },
+    {
+      "id": "lg.troubleshooting",
+      "name": "LG TroubleShooting",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [
+          "LGElectronics.LGTroubleShooting2.0"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Strumento LG di diagnosi e risoluzione problemi.",
+      "warning": "Utile solo per l'assistenza LG.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9pf6mzj9t7cm",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9PF6MZJ9T7CM"
+      ]
+    },
+    {
+      "id": "medion.erazer-controlcenter",
+      "name": "MEDION Erazer PC Control Center",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "MEDION.ErazerPCControlCenter",
+          "MEDION.ErazerPCControlCenterB860"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Controllo di ventole, profili e illuminazione dei PC MEDION Erazer.",
+      "warning": "Sui PC Erazer gestisce ventole e illuminazione: conservarlo se usato.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9nll2s5nctzr",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NLL2S5NCTZR",
+        "https://apps.microsoft.com/detail/9n5z6rwr5fng",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9N5Z6RWR5FNG"
       ]
     },
     {
@@ -4413,6 +5113,40 @@
       "sources": [
         "https://learn.microsoft.com/en-us/windows/application-management/provisioned-apps-windows-client-os",
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json"
+      ]
+    },
+    {
+      "id": "ms.bingwallpaper",
+      "name": "Bing Wallpaper",
+      "category": "optional_app",
+      "match": {
+        "appx_names": [
+          "Microsoft.BingWallpaper"
+        ],
+        "desktop_names": [
+          "Bing Wallpaper"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Microsoft Corporation"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Cambia ogni giorno lo sfondo con l'immagine di Bing; promosso da Bing.com e dalle offerte Microsoft.",
+      "warning": "Il cliente potrebbe averlo installato apposta.",
+      "sources": [
+        "https://apps.microsoft.com/detail/xpfp7f8rl7mb1w",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/XPFP7F8RL7MB1W",
+        "https://github.com/microsoft/winget-pkgs/tree/master/manifests/m/Microsoft/BingWallpaper"
       ]
     },
     {
@@ -4819,6 +5553,35 @@
       "sources": [
         "https://learn.microsoft.com/en-us/windows/application-management/provisioned-apps-windows-client-os",
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json"
+      ]
+    },
+    {
+      "id": "ms.loop",
+      "name": "Microsoft Loop",
+      "category": "optional_app",
+      "match": {
+        "appx_names": [
+          "Microsoft.MicrosoftLoop"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "App Microsoft per spazi di lavoro collaborativi Loop.",
+      "warning": "Serve solo a chi usa Loop con un account Microsoft 365.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9p1hq5tqzmgd",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9P1HQ5TQZMGD"
       ]
     },
     {
@@ -6404,7 +7167,8 @@
       "match": {
         "appx_names": [
           "9426MICRO-STARINTERNATION.MSICenter",
-          "9426MICRO-STARINTERNATION.DragonCenter"
+          "9426MICRO-STARINTERNATION.DragonCenter",
+          "9426MICRO-STARINTERNATION.MSICenterS"
         ],
         "desktop_names": [
           "MSI Center",
@@ -6434,7 +7198,38 @@
       "warning": "Gestisce ventole, profili prestazioni, illuminazione e batteria sui PC MSI.",
       "sources": [
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
-        "https://www.msi.com/Landing/MSI-Center"
+        "https://www.msi.com/Landing/MSI-Center",
+        "https://apps.microsoft.com/detail/9n16zdnsns37",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9N16ZDNSNS37"
+      ]
+    },
+    {
+      "id": "msi.creatorcenter",
+      "name": "MSI Creator Center",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "9426MICRO-STARINTERNATION.CreatorCenter"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Profili prestazionali e colore per i notebook MSI Creator.",
+      "warning": "Conservarla sui modelli Creator se il cliente usa i profili.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9n218q6czmp1",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9N218Q6CZMP1"
       ]
     },
     {
@@ -6567,6 +7362,39 @@
       "warning": "",
       "sources": [
         "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "promo.avast-cleanup",
+      "name": "Avast Cleanup",
+      "category": "promotion",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "Avast Cleanup Premium",
+          "Avast Cleanup"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Avast Software",
+          "Gen Digital Inc."
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Pulizia e ottimizzazione Avast a pagamento, spesso installata in prova insieme all'antivirus Avast.",
+      "warning": "Se il cliente ha acquistato la licenza, conservarla.",
+      "sources": [
+        "https://apps.microsoft.com/detail/xp9kn6zfrx08wd",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/XP9KN6ZFRX08WD"
       ]
     },
     {
@@ -7176,7 +8004,8 @@
         ],
         "desktop_name_prefixes": [],
         "publishers": [
-          "ExpressVPN"
+          "ExpressVPN",
+          "Expressco Services, LLC"
         ]
       },
       "scope": {
@@ -7192,7 +8021,10 @@
       "reason": "Software promozionale o in prova preinstallato dal produttore.",
       "warning": "Se il cliente ha un abbonamento ExpressVPN, non rimuovere.",
       "sources": [
-        "https://www.expressvpn.com/support/troubleshooting/uninstall-expressvpn-app/"
+        "https://www.expressvpn.com/support/troubleshooting/uninstall-expressvpn-app/",
+        "https://apps.microsoft.com/detail/xp9m14xf781p6r",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/XP9M14XF781P6R",
+        "https://github.com/microsoft/winget-pkgs/tree/master/manifests/e/ExpressVPN/ExpressVPN"
       ]
     },
     {
@@ -7407,6 +8239,34 @@
       "sources": [
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
         "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "promo.hulu",
+      "name": "Hulu",
+      "category": "promotion",
+      "match": {
+        "appx_names": [
+          "HULULLC.HULUPLUS"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": true,
+      "reason": "App di streaming sponsorizzata.",
+      "warning": "",
+      "sources": [
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json"
       ]
     },
     {
@@ -7781,6 +8641,37 @@
       ]
     },
     {
+      "id": "promo.onecalendar",
+      "name": "One Calendar",
+      "category": "promotion",
+      "match": {
+        "appx_names": [
+          "64885BlueEdge.OneCalendar"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": true,
+      "reason": "App calendario di terze parti distribuita come app promozionale.",
+      "warning": "",
+      "sources": [
+        "https://apps.microsoft.com/detail/9wzdncrdr0sf",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9WZDNCRDR0SF",
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
       "id": "promo.pandora",
       "name": "Pandora",
       "category": "promotion",
@@ -8024,7 +8915,8 @@
       "category": "promotion",
       "match": {
         "appx_names": [
-          "flaregamesGmbH.RoyalRevolt2"
+          "flaregamesGmbH.RoyalRevolt2",
+          "flaregamesGmbH.RoyalRevolt"
         ],
         "desktop_names": [],
         "desktop_name_prefixes": [],
@@ -8484,7 +9376,8 @@
       "match": {
         "appx_names": [],
         "desktop_names": [
-          "CCleaner"
+          "CCleaner",
+          "CCleaner 7"
         ],
         "desktop_name_prefixes": [],
         "publishers": [
@@ -8507,7 +9400,9 @@
       "warning": "Se il cliente lo usa consapevolmente, conservarlo.",
       "sources": [
         "https://learn.microsoft.com/en-us/defender-endpoint/detect-block-potentially-unwanted-apps-microsoft-defender-antivirus",
-        "https://learn.microsoft.com/en-us/defender-xdr/criteria"
+        "https://learn.microsoft.com/en-us/defender-xdr/criteria",
+        "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Piriform/CCleaner",
+        "https://github.com/microsoft/winget-pkgs/tree/master/manifests/p/Piriform/CCleaner/Slim"
       ]
     },
     {
@@ -9093,7 +9988,12 @@
       "name": "Samsung Account / Cloud / Care+ / Analytics",
       "category": "oem_utility",
       "match": {
-        "appx_names": [],
+        "appx_names": [
+          "SAMSUNGELECTRONICSCO.LTD.SamsungAccount",
+          "SAMSUNGELECTRONICSCO.LTD.SamsungCloudPlatformManag",
+          "SAMSUNGELECTRONICSCO.LTD.SamsungPCCleaner",
+          "SAMSUNGELECTRONICSCO.LTD.SamsungSmartSwitch"
+        ],
         "desktop_names": [
           "Samsung Account",
           "Samsung Cloud",
@@ -9128,7 +10028,15 @@
       "warning": "",
       "sources": [
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
-        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
+        "https://apps.microsoft.com/detail/9p98t77876kz",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9P98T77876KZ",
+        "https://apps.microsoft.com/detail/9nfwhchm52hq",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NFWHCHM52HQ",
+        "https://apps.microsoft.com/detail/9nblggh4xdv0",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NBLGGH4XDV0",
+        "https://apps.microsoft.com/detail/9nh4f7j77cpd",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NH4F7J77CPD"
       ]
     },
     {
@@ -9177,7 +10085,9 @@
           "SAMSUNGELECTRONICSCoLtd.SamsungQuickShare",
           "SAMSUNGELECTRONICSCoLtd.MultiControl",
           "SAMSUNGELECTRONICSCoLtd.SecondScreen",
-          "SAMSUNGELECTRONICSCO.LTD.SmartThingsWindows"
+          "SAMSUNGELECTRONICSCO.LTD.SmartThingsWindows",
+          "SAMSUNGELECTRONICSCoLtd.SamsungContinuityService",
+          "SAMSUNGELECTRONICSCO.LTD.SamsungFind"
         ],
         "desktop_names": [
           "Samsung Flow",
@@ -9209,7 +10119,40 @@
       "warning": "Utile se il cliente ha un telefono Galaxy.",
       "sources": [
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
-        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
+        "https://apps.microsoft.com/detail/9ngw9k44gq5f",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NGW9K44GQ5F",
+        "https://apps.microsoft.com/detail/9mwd59czj1rn",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9MWD59CZJ1RN"
+      ]
+    },
+    {
+      "id": "samsung.galaxybuds",
+      "name": "Galaxy Buds",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "SAMSUNGELECTRONICSCO.LTD.GalaxyBuds"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Gestione delle cuffie Samsung Galaxy Buds.",
+      "warning": "Superflua senza Galaxy Buds.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9nhtlwtkfznb",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NHTLWTKFZNB"
       ]
     },
     {
@@ -9253,7 +10196,9 @@
       "name": "Samsung Settings / Update",
       "category": "hardware_utility",
       "match": {
-        "appx_names": [],
+        "appx_names": [
+          "SAMSUNGELECTRONICSCO.LTD.SamsungUpdate"
+        ],
         "desktop_names": [
           "Samsung Settings",
           "Samsung Update",
@@ -9284,7 +10229,9 @@
       "warning": "ATTENZIONE: Samsung Settings gestisce batteria, tasti e display; Samsung Update fornisce driver e BIOS.",
       "sources": [
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
-        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+        "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
+        "https://apps.microsoft.com/detail/9nq3hdb99vbf",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NQ3HDB99VBF"
       ]
     },
     {
@@ -9374,7 +10321,9 @@
       "name": "Avast / AVG Antivirus (gratuito o in prova)",
       "category": "security_trial",
       "match": {
-        "appx_names": [],
+        "appx_names": [
+          "51CA791E.AvastAntivirusDownloadCenter"
+        ],
         "desktop_names": [
           "Avast Free Antivirus",
           "Avast Premium Security",
@@ -9403,7 +10352,11 @@
       "reason": "Antivirus gratuito spesso installato in bundle con altri programmi (CCleaner, driver).",
       "warning": "Se il cliente ha scelto o pagato Avast/AVG, non rimuovere.",
       "sources": [
-        "https://learn.microsoft.com/en-us/defender-endpoint/detect-block-potentially-unwanted-apps-microsoft-defender-antivirus"
+        "https://learn.microsoft.com/en-us/defender-endpoint/detect-block-potentially-unwanted-apps-microsoft-defender-antivirus",
+        "https://apps.microsoft.com/detail/9nblggh5xg3k",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NBLGGH5XG3K",
+        "https://apps.microsoft.com/detail/xpdnzjfncr1b07",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/XPDNZJFNCR1B07"
       ]
     },
     {
@@ -9528,7 +10481,8 @@
       "category": "hardware_utility",
       "match": {
         "appx_names": [
-          "Microsoft.SurfaceApp"
+          "Microsoft.SurfaceApp",
+          "Microsoft.SurfaceHub"
         ],
         "desktop_names": [],
         "desktop_name_prefixes": [],
@@ -9547,7 +10501,9 @@
       "reason": "App Surface per penna, batteria e aggiornamenti.",
       "warning": "Necessaria per configurare la Surface Pen e le periferiche Surface.",
       "sources": [
-        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json"
+        "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
+        "https://apps.microsoft.com/detail/9wzdncrfjb8p",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9WZDNCRFJB8P"
       ]
     },
     {

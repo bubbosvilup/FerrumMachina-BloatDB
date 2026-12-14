@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.4.0 — identità verificate su fonti Microsoft
+
+- 327 voci (+30). Identità ricavate dai manifest ufficiali del Microsoft Store (`storeedgefd.dsx.mp.microsoft.com`, nome del pacchetto AppX e voce Programmi e funzionalità) e dall'indice winget pubblicato da Microsoft (`winget-pkgs`).
+- Correzioni che impedivano il riconoscimento:
+  - ExpressVPN: publisher reale `Expressco Services, LLC`.
+  - Lenovo Ready For: nomi `Smart Connect` / `Ready For Assistant / Smart Connect` e publisher Motorola.
+  - CCleaner: nome versionato `CCleaner 7`.
+  - App Surface: il pacchetto reale è `Microsoft.SurfaceHub`.
+- AppX aggiunte a voci esistenti: Samsung (account, Cloud, Device Care, Smart Switch, Galaxy Connect, Find, Update), LG Update, MSI Center S, Intel Graphics Command Center Beta, Avast, Alienware Digital Delivery, Royal Revolt.
+- Nuove voci:
+  - HP: Display Center, Programmable Key, Accessory Center, Quick Pair, Cloud Recovery Tool.
+  - ASUS: Keyboard Hotkeys, ProArt Creator Hub, Splendid (AppX), TUF Aura Core, ROG GameVisual.
+  - Acer: PredatorSense.
+  - Dell: PremierColor/CinemaColor, Touchpad Assistant, SmartByte.
+  - Lenovo: Display Control Center, Accessories and Display Manager, Pen Settings.
+  - Altri produttori: Killer Intelligence Center, MSI Creator Center, Galaxy Buds, LG PowerManager e TroubleShooting, Huawei Histen, dynabook Support Utility, MEDION Erazer Control Center.
+  - Software: Avast Cleanup, One Calendar, Hulu, Microsoft Loop, Bing Wallpaper.
+- Ancora da collaudare sul campo.
+
 ## 0.3.0 — copertura HP / ASUS / Lenovo
 
 - 297 voci (+27). Seconda ricerca centrata sui marchi venduti: HP, ASUS, Lenovo.

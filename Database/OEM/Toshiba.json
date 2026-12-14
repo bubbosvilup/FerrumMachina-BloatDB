@@ -1,7 +1,7 @@
 {
   "format": "ferrum-machina-bloatdb",
   "schema": 2,
-  "version": "0.3.0",
+  "version": "0.4.0",
   "entries": [
     {
       "id": "toshiba.eco",
@@ -144,6 +144,35 @@
       "warning": "",
       "sources": [
         "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "dynabook.supportutility",
+      "name": "dynabook Support Utility",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [
+          "7906AAC0.dynabookSupportUtility"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Informazioni di sistema e supporto dynabook.",
+      "warning": "Utile solo per l'assistenza dynabook.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9plv5dtb04kd",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9PLV5DTB04KD"
       ]
     }
   ]

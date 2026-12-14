@@ -1,7 +1,7 @@
 {
   "format": "ferrum-machina-bloatdb",
   "schema": 2,
-  "version": "0.3.0",
+  "version": "0.4.0",
   "entries": [
     {
       "id": "acer.carecenter",
@@ -397,6 +397,35 @@
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
         "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "acer.predatorsense",
+      "name": "PredatorSense",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "AcerIncorporated.PredatorSenseV30"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Controllo di ventole, overclock e illuminazione dei PC Acer Predator.",
+      "warning": "Sui Predator gestisce ventole e profili prestazionali: conservarla se il cliente gioca.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9mwxq15jq4xr",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9MWXQ15JQ4XR"
       ]
     }
   ]

@@ -1,7 +1,7 @@
 {
   "format": "ferrum-machina-bloatdb",
   "schema": 2,
-  "version": "0.3.0",
+  "version": "0.4.0",
   "entries": [
     {
       "id": "asus.aisuite",
@@ -627,6 +627,151 @@
       "sources": [
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
         "https://github.com/arcadesdude/BRU"
+      ]
+    },
+    {
+      "id": "asus.keyboardhotkeys",
+      "name": "ASUS Keyboard Hotkeys",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "B9ECED6F.ASUSKeyboardHotkeys"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Gestisce i tasti funzione e le scorciatoie della tastiera dei notebook ASUS.",
+      "warning": "Rimuovendola alcuni tasti Fn (es. microfono, schermo) possono smettere di funzionare.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9pk20dg5fb6b",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9PK20DG5FB6B"
+      ]
+    },
+    {
+      "id": "asus.proartcreatorhub",
+      "name": "ProArt Creator Hub",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "B9ECED6F.ProArtCreatorCenter"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Calibrazione colore, monitoraggio e profili di prestazione per i PC ProArt.",
+      "warning": "Su PC ProArt gestisce colore e prestazioni: conservarla se il cliente la usa.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9nm0hh6wdn7q",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NM0HH6WDN7Q"
+      ]
+    },
+    {
+      "id": "asus.splendid-appx",
+      "name": "ASUS Splendid (app Store)",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "B9ECED6F.Splendid"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Modalità colore dello schermo dei notebook ASUS (versione AppX di Splendid).",
+      "warning": "Rimuovendola si perdono le modalità colore e il filtro luce blu di ASUS.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9nblggh406fq",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NBLGGH406FQ"
+      ]
+    },
+    {
+      "id": "asus.tufauracore",
+      "name": "TUF Aura Core",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "B9ECED6F.TUFAuraCore"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Illuminazione RGB della tastiera dei notebook ASUS TUF.",
+      "warning": "Senza l'app l'illuminazione della tastiera non è più personalizzabile.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9nnfl39xkxdn",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NNFL39XKXDN"
+      ]
+    },
+    {
+      "id": "asus.rog-gamevisual",
+      "name": "ROG GameVisual",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "B9ECED6F.ROGGameVisual"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Profili colore dello schermo per notebook ASUS ROG.",
+      "warning": "Si perdono i profili colore ROG; lo schermo continua a funzionare.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9phdjr2jnmg0",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9PHDJR2JNMG0"
       ]
     }
   ]

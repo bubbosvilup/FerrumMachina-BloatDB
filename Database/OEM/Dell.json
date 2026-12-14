@@ -1,7 +1,7 @@
 {
   "format": "ferrum-machina-bloatdb",
   "schema": 2,
-  "version": "0.3.0",
+  "version": "0.4.0",
   "entries": [
     {
       "id": "dell.alienware",
@@ -162,11 +162,13 @@
       "category": "oem_utility",
       "match": {
         "appx_names": [
-          "DellInc.DellDigitalDelivery"
+          "DellInc.DellDigitalDelivery",
+          "DellInc.AlienwareDigitalDelivery"
         ],
         "desktop_names": [
           "Dell Digital Delivery",
-          "Dell Digital Delivery Services"
+          "Dell Digital Delivery Services",
+          "Dell-Alienware Purchased Apps"
         ],
         "desktop_name_prefixes": [],
         "publishers": [
@@ -192,7 +194,11 @@
         "https://github.com/Raphire/Win11Debloat/blob/master/Config/Apps.json",
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1",
         "https://github.com/arcadesdude/BRU",
-        "https://www.dell.com/support/kbdoc/en-us/000126017/dell-digital-delivery"
+        "https://www.dell.com/support/kbdoc/en-us/000126017/dell-digital-delivery",
+        "https://apps.microsoft.com/detail/9pn5tfphg85x",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9PN5TFPHG85X",
+        "https://apps.microsoft.com/detail/xpfmgmpb9tlff6",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/XPFMGMPB9TLFF6"
       ]
     },
     {
@@ -525,6 +531,100 @@
       "warning": "Gestione audio (equalizzatore, rilevamento cuffie) su molti Dell: rimuoverla puo' peggiorare l'audio.",
       "sources": [
         "https://github.com/andrew-s-taylor/public/blob/main/De-Bloat/RemoveBloat.ps1"
+      ]
+    },
+    {
+      "id": "dell.portraitdisplays-color",
+      "name": "PremierColor / CinemaColor for Dell",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "PortraitDisplays.DellPremierColor",
+          "PortraitDisplays.DellCinemaColor"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Profili colore dello schermo Dell (PremierColor, CinemaColor) di Portrait Displays.",
+      "warning": "Si perdono le modalità colore Dell; lo schermo continua a funzionare.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9n9pjgjg009k",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9N9PJGJG009K",
+        "https://apps.microsoft.com/detail/9nrbz5zfdv61",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9NRBZ5ZFDV61"
+      ]
+    },
+    {
+      "id": "dell.touchpadassistant",
+      "name": "Dell Touchpad Assistant",
+      "category": "hardware_utility",
+      "match": {
+        "appx_names": [
+          "C1E561A0.DellTouchpadAssistant"
+        ],
+        "desktop_names": [],
+        "desktop_name_prefixes": [],
+        "publishers": []
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Impostazioni avanzate del touchpad ALPS su notebook Dell.",
+      "warning": "Le impostazioni base del touchpad restano nelle Impostazioni di Windows.",
+      "sources": [
+        "https://apps.microsoft.com/detail/9n5gllfvs68r",
+        "https://storeedgefd.dsx.mp.microsoft.com/v9.0/packageManifests/9N5GLLFVS68R"
+      ]
+    },
+    {
+      "id": "dell.smartbyte",
+      "name": "SmartByte Drivers and Services",
+      "category": "oem_utility",
+      "match": {
+        "appx_names": [],
+        "desktop_names": [
+          "SmartByte Drivers and Services"
+        ],
+        "desktop_name_prefixes": [],
+        "publishers": [
+          "Rivet Networks"
+        ]
+      },
+      "scope": {
+        "os_versions": [
+          "10",
+          "11"
+        ],
+        "manufacturers": [],
+        "families": [],
+        "models": []
+      },
+      "recommended": false,
+      "reason": "Software Rivet Networks preinstallato su Dell Inspiron per dare priorità al traffico video; segnalato per consumo di CPU e reinstallazioni automatiche.",
+      "warning": "Può essere reinstallato da Dell Update/SupportAssist. Su alcuni modelli gestisce la priorità di rete: verificare la connessione dopo la rimozione.",
+      "sources": [
+        "https://www.anandtech.com/show/11442",
+        "https://www.dell.com/community/Networking-Internet-Bluetooth/Beware-of-SmartByte/td-p/6130892",
+        "https://www.dell.com/community/Inspiron/Smartbyte-reinstalls-itself-How-to-make-it-stop/m-p/7280382",
+        "https://www.advanceduninstaller.com/SmartByte-Drivers-and-Services-6a183efcdf8c78cb3e7c3eafa64ec907-application.htm"
       ]
     }
   ]
