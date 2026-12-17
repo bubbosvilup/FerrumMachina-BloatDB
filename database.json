@@ -1,7 +1,7 @@
 {
   "format": "ferrum-machina-bloatdb",
   "schema": 2,
-  "version": "0.4.0",
+  "version": "0.5.0",
   "entries": [
     {
       "id": "acer.carecenter",
@@ -8453,20 +8453,22 @@
     },
     {
       "id": "promo.mcafee-webadvisor",
-      "name": "McAfee WebAdvisor",
+      "name": "McAfee WebAdvisor / Security Scan",
       "category": "promotion",
       "match": {
         "appx_names": [],
-        "desktop_names": [
+        "desktop_names": [],
+        "desktop_name_prefixes": [
           "McAfee WebAdvisor",
-          "McAfee Security Scan Plus",
+          "McAfee Web Advisor",
+          "McAfee Web Boost",
           "McAfee Security Scan"
         ],
-        "desktop_name_prefixes": [],
         "publishers": [
           "McAfee, LLC",
           "McAfee, Inc.",
-          "McAfee LLC"
+          "McAfee LLC",
+          "McAfee"
         ]
       },
       "scope": {
@@ -9491,10 +9493,12 @@
           "IObit Uninstaller",
           "Smart Defrag",
           "IObit Malware Fighter",
-          "IObit Software Updater"
+          "IObit Software Updater",
+          "IObit Smart Defrag"
         ],
         "publishers": [
-          "IObit"
+          "IObit",
+          "IObit Information Technology"
         ]
       },
       "scope": {
@@ -10402,23 +10406,28 @@
       "category": "security_trial",
       "match": {
         "appx_names": [
-          "5A894077.McAfeeSecurity"
+          "5A894077.McAfeeSecurity",
+          "McAfeeWPSSparsePackage"
         ],
         "desktop_names": [
+          "McAfee Security",
+          "McAfee+"
+        ],
+        "desktop_name_prefixes": [
           "McAfee LiveSafe",
           "McAfee Total Protection",
-          "McAfee AntiVirus Plus",
+          "McAfee AntiVirus",
           "McAfee Internet Security",
           "McAfee Safe Connect",
           "McAfee Personal Security",
-          "McAfee+",
-          "McAfee Security"
+          "McAfee Multi Access",
+          "McAfee Smart AV"
         ],
-        "desktop_name_prefixes": [],
         "publishers": [
           "McAfee, LLC",
           "McAfee, Inc.",
-          "McAfee LLC"
+          "McAfee LLC",
+          "McAfee"
         ]
       },
       "scope": {
