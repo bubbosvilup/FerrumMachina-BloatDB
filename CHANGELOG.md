@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.0 — McAfee riconosciuto in tutte le varianti
+
+- McAfee: i nomi dei prodotti diventano prefissi, così vengono riconosciute anche le varianti con edizione, anno o simboli (`McAfee® Total Protection`, `McAfee LiveSafe 2025`…). Aggiunti Multi Access, Smart AV, `McAfee Web Advisor` e Web Boost, l'AppX `McAfeeWPSSparsePackage` e il publisher `McAfee`.
+- IObit: prefisso `IObit Smart Defrag` e publisher `IObit Information Technology`.
+- Il client Debloat Modern 3.1 confronta i nomi senza ® ™ © e i publisher senza punteggiatura e forma societaria (`McAfee`, `McAfee, LLC` e `McAfee, Inc.` coincidono): vedi SCHEMA.md.
+
 ## 0.4.0 — identità verificate su fonti Microsoft
 
 - 327 voci (+30). Identità ricavate dai manifest ufficiali del Microsoft Store (`storeedgefd.dsx.mp.microsoft.com`, nome del pacchetto AppX e voce Programmi e funzionalità) e dall'indice winget pubblicato da Microsoft (`winget-pkgs`).

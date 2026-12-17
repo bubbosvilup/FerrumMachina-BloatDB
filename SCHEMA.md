@@ -8,6 +8,12 @@ Novità rispetto allo schema 1: `match.desktop_name_prefixes` (obbligatorio, anc
 
 ID globalmente univoci e stabili (`^[a-z0-9._-]{1,120}$`). Confronti case-insensitive dopo trim degli spazi esterni. Nessun regex, wildcard o comando proveniente dal database.
 
+Da Debloat Modern 3.1 il client normalizza entrambi i lati prima del confronto desktop:
+- **nomi:** rimuove ® ™ © e compatta gli spazi;
+- **publisher:** rimuove inoltre punteggiatura (`. , "`) e forma societaria finale (Inc, LLC, Ltd, Corp, Co, GmbH, AG, PLC, S.A., S.r.l., S.p.A., s.r.o., B.V., Pte).
+
+Un solo publisher per azienda è quindi sufficiente; elencare le varianti resta utile ai client precedenti.
+
 - **AppX**: nome del pacchetto esatto (`Name` di `Get-AppxPackage` / `DisplayName` di `Get-AppxProvisionedPackage`), mai il PackageFullName versionato.
 - **Desktop**: `DisplayName` esatto (`desktop_names`) **oppure** che inizia con un prefisso (`desktop_name_prefixes`, minimo 5 caratteri), **e** `Publisher` esatto in `publishers`. Il publisher è sempre obbligatorio: un prefisso senza publisher non esiste.
 - I prefissi servono solo per prodotti con nome variabile (lingua, versione, edizione: `Microsoft 365 - it-it`, `Norton 360 …`, `WildTangent Games App (…)`). Prefissi che coincidono con il nome di un produttore (`HP`, `Dell`, `Microsoft`…) sono vietati.
